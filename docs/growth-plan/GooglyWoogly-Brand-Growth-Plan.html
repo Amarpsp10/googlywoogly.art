@@ -1,0 +1,1511 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GooglyWoogly Art — Brand &amp; Growth Plan 2026–2028</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an A4 strategy report. Cover, one-page summary, then six parts, each opening on a new page.
+   Body in Mukta, display in Baloo 2 (both Ek Type, with Devanagari), data in IBM Plex Mono.
+   Accent is the brand's own theme pink (#FF8FAB, from site.webmanifest) with a darker rose for text. */
+:root{
+  --ink:#2A1A21; --muted:#6B5660; --paper:#FFFFFF; --wash:#FFF3F6; --line:#EFD7DF;
+  --pink:#FF8FAB; --rose:#B4234F; --rose-soft:#FCE4EC;
+  --dev:#17695B; --dev-soft:#E2F2EE; --sun:#7A5300; --sun-soft:#FFF2D2; --red:#9F1D1D; --red-soft:#FDE8E8;
+  --ok:#1E6B3A; --ok-soft:#E3F3E8;
+  --display:"Baloo 2","Mukta","Segoe UI",system-ui,sans-serif;
+  --body:"Mukta","Segoe UI",system-ui,-apple-system,"Noto Sans",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink)}
+body{margin:0;font-family:var(--body);font-size:10.6pt;line-height:1.5;background:var(--paper);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.doc{max-width:860px;margin:0 auto;padding-inline:16px;padding-block:24px 64px}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.15;text-wrap:balance;color:var(--ink);margin:0}
+h1.part{font-size:26pt;font-weight:800;margin:0 0 4pt}
+.part-kicker{font-family:var(--mono);font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);margin-bottom:6pt}
+.part-intro{font-size:11.5pt;color:var(--muted);max-width:62ch;margin:0 0 14pt}
+h2{font-size:15.5pt;font-weight:700;margin:18pt 0 6pt;color:var(--rose)}
+h3{font-size:12pt;font-weight:700;margin:12pt 0 4pt}
+h4{font-size:10.6pt;font-weight:700;margin:10pt 0 2pt}
+p{margin:0 0 6pt;max-width:72ch;orphans:3;widows:3}
+ul,ol{margin:2pt 0 8pt;padding-left:16pt}
+li{margin:1.5pt 0}
+a{color:var(--rose);text-decoration:none;border-bottom:1px solid var(--rose-soft)}
+strong{font-weight:700}
+em{font-style:italic}
+code,.mono{font-family:var(--mono);font-size:.86em;background:var(--wash);padding:0 3px;border-radius:3px;overflow-wrap:anywhere}
+.small{font-size:9pt;color:var(--muted)}
+.lead{font-size:11.5pt}
+hr{border:0;border-top:1px solid var(--line);margin:14pt 0}
+
+/* tables */
+.tw{overflow-x:auto;margin:6pt 0 10pt}
+table{border-collapse:collapse;width:100%;font-size:9pt;line-height:1.38}
+th,td{text-align:left;vertical-align:top;padding:4.5pt 6pt;border-bottom:1px solid var(--line)}
+th{font-family:var(--mono);font-weight:500;font-size:7.6pt;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--wash);border-bottom:1px solid var(--line)}
+td.n,th.n{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+td.d{font-family:var(--mono);font-size:8.3pt;white-space:nowrap}
+tr.hl td{background:var(--rose-soft)}
+tbody tr{break-inside:avoid}
+thead{display:table-header-group}
+table.kv td:first-child{width:28%;font-weight:600}
+
+/* chips & callouts */
+.tag{display:inline-block;font-family:var(--mono);font-size:7.4pt;font-weight:500;letter-spacing:.04em;padding:0 5px;border-radius:4px;line-height:1.6;vertical-align:1px;white-space:nowrap}
+.v{background:var(--rose-soft);color:var(--rose)}
+.a{background:var(--dev-soft);color:var(--dev)}
+.ok{background:var(--ok-soft);color:var(--ok)}
+.no{background:var(--red-soft);color:var(--red)}
+.warn{background:var(--sun-soft);color:var(--sun)}
+.callout{border-left:3pt solid var(--pink);background:var(--wash);padding:7pt 10pt;margin:8pt 0 10pt;break-inside:avoid;border-radius:0 6px 6px 0}
+.callout.dev{border-color:var(--dev);background:var(--dev-soft)}
+.callout.warn{border-color:#E0A800;background:var(--sun-soft)}
+.callout.red{border-color:var(--red);background:var(--red-soft)}
+.callout p:last-child,.callout ul:last-child{margin-bottom:0}
+.callout .h{font-family:var(--display);font-weight:700;font-size:10.8pt;display:block;margin-bottom:2pt}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8pt;margin:6pt 0 10pt}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8pt;margin:6pt 0 10pt}
+.card{border:1px solid var(--line);border-radius:8px;padding:8pt 10pt;break-inside:avoid;min-width:0}
+.card h4{margin-top:0;color:var(--rose)}
+.ct{font-family:var(--display);font-weight:700;font-size:10.6pt;line-height:1.2;color:var(--rose);margin:0 0 3pt}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.big{font-family:var(--display);font-weight:800;font-size:20pt;line-height:1;color:var(--rose);font-variant-numeric:tabular-nums}
+.quote{font-family:var(--display);font-size:16pt;font-weight:700;color:var(--rose);margin:6pt 0}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:0 7px;margin:1.5pt 2pt 1.5pt 0;font-size:8.6pt;background:var(--paper)}
+.checklist{list-style:none;padding-left:0}
+.checklist li{padding-left:16pt;position:relative}
+.checklist li::before{content:"";position:absolute;left:1pt;top:4pt;width:8pt;height:8pt;border:1.2px solid var(--rose);border-radius:2px}
+.script{border:1px dashed var(--line);border-radius:8px;padding:6pt 10pt;margin:6pt 0;break-inside:avoid}
+.script .k{display:block;font-family:var(--mono);font-size:7.6pt;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2pt}
+.hindi{font-family:var(--body)}
+.keep{break-inside:avoid}
+
+/* cover */
+.cover{min-height:250mm;display:flex;flex-direction:column;justify-content:space-between;padding-block:10mm 6mm}
+.wordmark{font-family:var(--display);font-weight:800;font-size:40pt;line-height:1;letter-spacing:-.01em;color:var(--ink);display:flex;align-items:center;flex-wrap:wrap}
+.eyes{display:inline-flex;gap:2pt;margin:0 1pt;transform:translateY(3pt)}
+.eye{width:27pt;height:27pt;border-radius:50%;background:#fff;border:2.4pt solid var(--ink);position:relative;display:inline-block}
+.eye::after{content:"";position:absolute;width:12pt;height:12pt;border-radius:50%;background:var(--ink);top:9pt;left:5pt}
+.eye+.eye::after{top:4pt;left:9pt}
+.cover h1{font-size:30pt;font-weight:800;margin-top:12pt;max-width:16ch}
+.cover .sub{font-size:13pt;color:var(--muted);max-width:52ch;margin-top:8pt}
+.cover .thesis{font-family:var(--display);font-weight:700;font-size:15pt;color:var(--rose);max-width:40ch;margin-top:18pt}
+.cover .meta{font-family:var(--mono);font-size:8.6pt;color:var(--muted);display:grid;grid-template-columns:auto 1fr;gap:3pt 14pt;margin-top:20pt}
+.swatches{display:flex;gap:6pt;margin-top:14pt}
+.swatches span{width:30pt;height:8pt;border-radius:4pt;display:block}
+
+/* toc */
+.toc ol{list-style:none;padding-left:0;margin:0}
+.toc>ol>li{margin:6pt 0 2pt;font-family:var(--display);font-weight:700;font-size:11.5pt}
+.toc>ol>li>ol{margin:1pt 0 4pt 12pt}
+.toc>ol>li>ol>li{font-family:var(--body);font-weight:400;font-size:9.6pt;margin:0}
+.toc a{border:0;color:var(--ink)}
+.toc .pn{font-family:var(--mono);font-size:8pt;color:var(--rose);margin-right:6pt}
+
+/* print */
+@page{size:A4}
+@media print{
+  .doc{max-width:none;padding:0}
+  .newpage{break-before:page}
+  h2,h3,h4{break-after:avoid}
+  .tw{overflow:visible}
+  a{border-bottom:0}
+}
+@media screen{
+  .newpage{margin-top:40px;padding-top:28px;border-top:2px solid var(--line)}
+}
+@media (max-width:640px){
+  .grid2,.grid3{grid-template-columns:1fr}
+  .wordmark{font-size:30pt}
+  .eye{width:20pt;height:20pt}
+  .eye::after{width:9pt;height:9pt;top:6pt;left:4pt}
+  .eye+.eye::after{top:3pt;left:7pt}
+}
+</style>
+</head>
+<body>
+<div class="doc">
+
+<!-- COVER -->
+<section class="cover" id="cover">
+  <div>
+    <div class="part-kicker">Brand &amp; growth plan · organic, ₹0 media budget</div>
+    <div class="wordmark" aria-label="GooglyWoogly Art">G<span class="eyes" aria-hidden="true"><span class="eye"></span><span class="eye"></span></span>glyWoogly&nbsp;Art</div>
+    <h1>From a Jaipur studio to the gift India asks for by name</h1>
+    <p class="sub">The first 12 months of organic growth, plus the long game: building the brand, ranking across every search surface, and becoming the answer AI assistants give when someone asks for a personal gift.</p>
+    <p class="thesis">Every delivered gift is a billboard. Every Reel is a storefront. Every occasion is a launch. Every mention teaches Google and the AI assistants who we are.</p>
+  </div>
+  <div>
+    <div class="swatches" aria-hidden="true"><span style="background:#FF8FAB"></span><span style="background:#B4234F"></span><span style="background:#8ED1C1"></span><span style="background:#F7DC7A"></span><span style="background:#2A1A21"></span></div>
+    <div class="meta">
+      <span>Brand</span><span>GooglyWoogly Art · googlywoogly.art · Instagram @googlywoogly_arrtt · WhatsApp +91 63678 51899</span>
+      <span>Founder</span><span>Vanshika Bhatia (maker, owner) — tasks tagged <span class="tag v">V</span></span>
+      <span>Engineering</span><span>Amar — tasks tagged <span class="tag a">A</span></span>
+      <span>Written</span><span>Sunday 11 October 2026 · horizon to October 2028</span>
+      <span>Status</span><span>v2 — adds Parts 3–5 (brand, search everywhere, AI assistants) to the 12-month plan</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- SUMMARY -->
+<section class="newpage" id="summary">
+  <div class="part-kicker">The plan on one page</div>
+  <h1 class="part">Summary</h1>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="ct">Where we stand (11 Oct 2026)</div>
+      <ul>
+        <li><strong>The hard part is built:</strong> 12 photogenic, personal products (₹150–₹2,299), a fast server-rendered store, WhatsApp closing, an admin that runs from a phone.</li>
+        <li><strong>The site leaks attention:</strong> a host conflict (every URL 307-redirects to <code>www</code> while every canonical says the apex), 9 duplicate product pages, 3 URLs that show a different product, 9 empty category tiles, placeholder testimonials, and stock/AI images where the real founder and products should be.</li>
+        <li><strong>Outside the site we barely exist:</strong> Bing returns no pages, Common Crawl (Sept 2026) has no captures, no directory or press mentions found. Search engines and AI assistants have almost nothing to say about us yet.</li>
+        <li><strong>The name is crowded:</strong> Google's suggestions for "googly woogly" belong to an old Pond's Cold Cream ad ("Googly Woogly Wooksh"), and "Googly Woogly" is already a registered trademark of other owners in four classes — one of them a gift seller in Rajasthan. The logo doesn't use the name's best asset, the googly eye.</li>
+        <li><strong>Demand fits us:</strong> India searches by <em>person × occasion × budget</em> ("gift for papa from first salary", "gift for boyfriend under 500"), and our catalog answers exactly those searches.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="ct">What we will do</div>
+      <ul>
+        <li><strong>Part 2 · First 12 months:</strong> fix the leaks in week 1, then run Diwali → weddings → Valentine's → Mother's/Father's Day → Rakhi → Diwali 2027 with a daily content engine, WhatsApp closing, corporate outreach and the recipient loop.</li>
+        <li><strong>Part 3 · Brand:</strong> one idea (<em>"Make them go googly"</em>), a googly-eye identity, a signature product, Vanshika as the face, and rituals that produce reactions, reviews and repeat buyers.</li>
+        <li><strong>Part 4 · Search everywhere:</strong> about 265 useful pages by Sep 2028 (≈100 guides, ≈50 gift pages by person, occasion and budget), ~200 sites linking to us, Jaipur local, and search on YouTube, Pinterest, Instagram and Maps.</li>
+        <li><strong>Part 5 · AI assistants:</strong> be crawlable, consistent and cited — Bing + IndexNow, complete schema, a facts page, mentions in the places assistants read, and a monthly 40-prompt test across ChatGPT, Gemini, AI Mode, Perplexity, Copilot, Meta AI and Claude.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>The first seven days</h3>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Action</th><th>Owner</th><th>Time</th></tr></thead>
+    <tbody>
+      <tr><td class="n">1</td><td>Fix the host conflict in Vercel Domains: apex serves the site, <code>www</code> → 308 to the apex</td><td><span class="tag a">A</span></td><td class="n">15 min</td></tr>
+      <tr><td class="n">2</td><td>Replace the share image, the "Meet the Artist" photo and the placeholder testimonials with real ones</td><td><span class="tag v">V</span> <span class="tag a">A</span></td><td class="n">2 h</td></tr>
+      <tr><td class="n">3</td><td>Remove the 9 duplicate listings, fix the 3 wrong URLs, hide empty categories</td><td><span class="tag v">V</span> <span class="tag a">A</span></td><td class="n">2 h</td></tr>
+      <tr><td class="n">4</td><td>Rewrite the 6 hero product pages (template in 2.12)</td><td><span class="tag v">V</span></td><td class="n">4 h</td></tr>
+      <tr><td class="n">5</td><td>Bing Webmaster Tools + IndexNow; read Search Console's Pages report</td><td><span class="tag a">A</span></td><td class="n">1 h</td></tr>
+      <tr><td class="n">6</td><td>WhatsApp Business catalog + quick replies; Pinterest and YouTube accounts</td><td><span class="tag v">V</span></td><td class="n">3 h</td></tr>
+      <tr><td class="n">7</td><td>Publish Diwali and Bhai Dooj order cut-offs; send the corporate sheet to 50 Jaipur contacts</td><td><span class="tag v">V</span></td><td class="n">3 h</td></tr>
+      <tr><td class="n">8</td><td>Book a trademark attorney's clearance search for "GooglyWoogly Art" (3.10)</td><td><span class="tag v">V</span></td><td class="n">30 min</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="keep">
+  <h3>Where this should take us</h3>
+  <p class="small">Directional targets. Replace with absolute numbers after four weeks of baseline data from the admin analytics, Search Console and Instagram Insights.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Measure</th><th class="n">Dec 2026</th><th class="n">Jun 2027</th><th class="n">Dec 2027</th><th class="n">Sep 2028</th></tr></thead>
+    <tbody>
+      <tr><td>Confirmed orders per week (north star)</td><td class="n">10</td><td class="n">25</td><td class="n">50</td><td class="n">80</td></tr>
+      <tr><td>Non-brand Google clicks per month</td><td class="n">150</td><td class="n">1,500</td><td class="n">5,000</td><td class="n">12,000</td></tr>
+      <tr><td>Branded searches ("googlywoogly…") per month</td><td class="n">100</td><td class="n">300</td><td class="n">1,000</td><td class="n">2,500</td></tr>
+      <tr><td>Referring domains (sites linking to us)</td><td class="n">25</td><td class="n">60</td><td class="n">120</td><td class="n">200</td></tr>
+      <tr><td>Genuine reviews (site + Google + directories)</td><td class="n">25</td><td class="n">100</td><td class="n">300</td><td class="n">600</td></tr>
+      <tr><td>AI prompt panel: answers that mention us (of 40 prompts × 7 assistants)</td><td class="n">baseline</td><td class="n">10%</td><td class="n">20%</td><td class="n">30%</td></tr>
+      <tr><td>Repeat-customer share of orders</td><td class="n">—</td><td class="n">15%</td><td class="n">20%</td><td class="n">25%</td></tr>
+    </tbody>
+  </table></div>
+  </div>
+
+  <div class="keep">
+  <h3>Decisions that unlock the most</h3>
+  <ul>
+    <li><strong>G-1 · Optional on-site payment (UPI/Razorpay) by Feb–Mar 2027</strong>, with WhatsApp still the default. Google Shopping free listings and the AI shopping surfaces require it (Part 5.6).</li>
+    <li><strong>B-1 · Adopt the brand idea and the googly-eye identity</strong> (Part 3.1–3.3) and keep them unchanged for two years.</li>
+    <li><strong>B-2 · Make the personalised magazine the signature product</strong> (Part 3.4).</li>
+    <li><strong>B-3 · Get a trademark clearance opinion this month</strong>, before spending on packaging or the new logo — "Googly Woogly" is already registered by others in classes 28, 30, 35 and 41 (Part 3.10).</li>
+    <li><strong>G-2 / G-4 · Free shipping above ₹1,499 and real Jaipur same-day delivery</strong> (Part 2).</li>
+  </ul>
+  </div>
+</section>
+
+<!-- TOC -->
+<section class="newpage toc" id="contents">
+  <div class="part-kicker">Contents</div>
+  <h1 class="part">What's inside</h1>
+  <ol>
+    <li><a href="#p1"><span class="pn">1</span>Where we stand</a>
+      <ol>
+        <li><a href="#p1-1">1.1 The business in numbers</a></li>
+        <li><a href="#p1-2">1.2 What India searches for</a></li>
+        <li><a href="#p1-3">1.3 Leaks on the site</a></li>
+        <li><a href="#p1-4">1.4 Technical SEO and AI-readiness check</a></li>
+        <li><a href="#p1-5">1.5 Brand and trust check</a></li>
+        <li><a href="#p1-6">1.6 What search engines and AI assistants know about us</a></li>
+      </ol></li>
+    <li><a href="#p2"><span class="pn">2</span>The first 12 months: the organic growth engine</a>
+      <ol>
+        <li><a href="#p2-1">2.1 Four engines, one scorecard</a></li>
+        <li><a href="#p2-2">2.2 Week 1: fix the leaks, open the channels</a></li>
+        <li><a href="#p2-3">2.3 Phase 1: Diwali and Bhai Dooj sprint</a></li>
+        <li><a href="#p2-4">2.4 Phase 2: weddings, Christmas, New Year</a></li>
+        <li><a href="#p2-5">2.5 Phase 3: the Valentine's week machine</a></li>
+        <li><a href="#p2-6">2.6 Phases 4–5: compounding and festive 2027</a></li>
+        <li><a href="#p2-7">2.7 Occasion calendar Oct 2026 → Nov 2027</a></li>
+        <li><a href="#p2-8">2.8 The daily engine</a></li>
+        <li><a href="#p2-9">2.9 Channel playbooks</a></li>
+        <li><a href="#p2-10">2.10 The hack list</a></li>
+        <li><a href="#p2-11">2.11 Scripts</a></li>
+        <li><a href="#p2-12">2.12 Product page template</a></li>
+      </ol></li>
+    <li><a href="#p3"><span class="pn">3</span>Building the brand</a>
+      <ol>
+        <li><a href="#p3-1">3.1 Brand platform</a></li>
+        <li><a href="#p3-2">3.2 The moments that make people think of us</a></li>
+        <li><a href="#p3-3">3.3 Distinctive assets and identity</a></li>
+        <li><a href="#p3-4">3.4 Signature product and naming</a></li>
+        <li><a href="#p3-5">3.5 Vanshika as the face of the brand</a></li>
+        <li><a href="#p3-6">3.6 Community and rituals</a></li>
+        <li><a href="#p3-7">3.7 Offline presence in Jaipur</a></li>
+        <li><a href="#p3-8">3.8 Customer experience as brand</a></li>
+        <li><a href="#p3-9">3.9 Reputation: reviews, press, partners, awards</a></li>
+        <li><a href="#p3-10">3.10 Protection and business foundations</a></li>
+        <li><a href="#p3-11">3.11 Brand health metrics</a></li>
+      </ol></li>
+    <li><a href="#p4"><span class="pn">4</span>Search everywhere (SEO)</a>
+      <ol>
+        <li><a href="#p4-1">4.1 Technical foundation</a></li>
+        <li><a href="#p4-2">4.2 Site architecture and topical map</a></li>
+        <li><a href="#p4-3">4.3 Page templates</a></li>
+        <li><a href="#p4-4">4.4 The content engine</a></li>
+        <li><a href="#p4-5">4.5 Authority: links, mentions, citations</a></li>
+        <li><a href="#p4-6">4.6 Local SEO in Jaipur</a></li>
+        <li><a href="#p4-7">4.7 Images, video and platform search</a></li>
+        <li><a href="#p4-8">4.8 Hindi, Hinglish and NRI demand</a></li>
+      </ol></li>
+    <li><a href="#p5"><span class="pn">5</span>Being the answer in AI assistants</a>
+      <ol>
+        <li><a href="#p5-1">5.1 Why this matters in India now</a></li>
+        <li><a href="#p5-2">5.2 How each assistant finds its sources</a></li>
+        <li><a href="#p5-3">5.3 AI-readiness checklist</a></li>
+        <li><a href="#p5-4">5.4 Writing pages assistants quote</a></li>
+        <li><a href="#p5-5">5.5 Mentions and entity building</a></li>
+        <li><a href="#p5-6">5.6 AI shopping and product feeds</a></li>
+        <li><a href="#p5-7">5.7 Measuring AI visibility</a></li>
+      </ol></li>
+    <li><a href="#p6"><span class="pn">6</span>Roadmap, numbers and guardrails</a>
+      <ol>
+        <li><a href="#p6-1">6.1 24-month roadmap</a></li>
+        <li><a href="#p6-2">6.2 Scorecard and targets</a></li>
+        <li><a href="#p6-3">6.3 Engineering backlog</a></li>
+        <li><a href="#p6-4">6.4 Costs</a></li>
+        <li><a href="#p6-5">6.5 Risks and guardrails</a></li>
+        <li><a href="#p6-6">6.6 Decisions needed</a></li>
+        <li><a href="#p6-7">6.7 Sources</a></li>
+      </ol></li>
+  </ol>
+</section>
+
+
+<!-- PART 1 -->
+<section class="newpage" id="p1">
+  <div class="part-kicker">Part 1</div>
+  <h1 class="part">Where we stand</h1>
+  <p class="part-intro">An audit of the live site, the demand around it, and what Google, Bing and the AI assistants can currently see, taken on 11 October 2026.</p>
+
+  <h2 id="p1-1">1.1 The business in numbers</h2>
+  <div class="tw"><table class="kv">
+    <tbody>
+      <tr><td>Who</td><td>Vanshika Bhatia, founder and maker, home studio in Jaipur. Runs everything from a phone.</td></tr>
+      <tr><td>Model</td><td>Guest checkout captures the order <strong>without payment</strong> → Vanshika confirms and collects payment on WhatsApp → made to order in 2–5 days → couriered pan-India in 3–6 days.</td></tr>
+      <tr><td>Live catalog</td><td><strong>19 listings, 12 distinct products:</strong> String Art "Papa" ₹1,599 · String Art ₹2,299 · <em>Koe Aur Dooja</em> personalised magazine ₹400 · Mini illustrated frame ₹150 (A5 ₹320, A4 ₹350, A3 ₹750) · Currency-note Money Cake ₹1,800 · Kinder Joy bouquet ₹1,499 · Hand-written scrapbook folder ₹999 · Penguin bouquet ₹1,599 · Chocolate message board ₹999 · Ferrero Rocher cake stand ₹1,200 · Kids stationery hamper ₹1,599 · Teddy-bear bouquet ₹2,200</td></tr>
+      <tr><td>Price band</td><td>₹150 – ₹2,299; realistic order value ≈ ₹1,000–1,600 (estimate — confirm in admin analytics)</td></tr>
+      <tr><td>Free shipping</td><td>Above ₹2,500 — higher than almost every single-item cart</td></tr>
+      <tr><td>Door to door</td><td>5–11 days, while most gift searches are last-minute</td></tr>
+      <tr><td>Tech</td><td>Next.js on Vercel, server-rendered, product JSON-LD, sitemap, in-house analytics with UTM capture, newsletter and bulk-inquiry forms, admin CMS. Search Console domain verification exists (DNS TXT).</td></tr>
+      <tr><td>Channels today</td><td>Website, Instagram <code>@googlywoogly_arrtt</code>, WhatsApp <code>+91 63678 51899</code>. No Pinterest, YouTube, Bing presence, directory listings or press found.</td></tr>
+      <tr><td>Still unknown</td><td>Instagram followers and reach, orders per month (placed vs confirmed), sessions per month, newsletter size. Needed to turn the targets into absolute numbers.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Every hero product is visual, emotional and personal: the chocolate letter board, the magazine cover, the string-art reveal and the money cake are watch-to-the-end formats on Reels, and they are what people send to each other on WhatsApp.</p>
+
+  <h2 id="p1-2">1.2 What India searches for</h2>
+  <p>Google India autocomplete for 65 gifting searches, pulled 11 Oct 2026. People search by <strong>person × occasion × budget</strong>, and the budget that keeps appearing is <strong>"under 500" / "under 1000"</strong>.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Demand cluster (what people type)</th><th>Our answer today</th><th>Gap</th></tr></thead>
+    <tbody>
+      <tr><td>"gift for papa" → birthday · retirement · <strong>from first salary</strong> · from daughter · under 200</td><td>String Art: Papa ₹1,599</td><td>Page uses none of these words; no ₹200–500 Papa gift</td></tr>
+      <tr><td>"gift for boyfriend / girlfriend" → birthday · <strong>under 500</strong> · under 1000 · anniversary · "boyfriend day"</td><td>Magazine ₹400, scrapbook ₹999, chocolate board ₹999</td><td>No recipient pages; no "under ₹500" badge</td></tr>
+      <tr><td>"handmade scrapbook" → for birthday · for boyfriend · photo album · ideas</td><td>Scrapbook folder ₹999</td><td>7 duplicate URLs split the signal</td></tr>
+      <tr><td>"chocolate bouquet" → near me · <strong>under 200 · under 500</strong> · for her · for him</td><td>Kinder Joy ₹1,499, Ferrero stand ₹1,200</td><td>No chocolate gift under ₹500; bouquets filed under Hampers</td></tr>
+      <tr><td>"personalized magazine" → gift · for anniversary · price · near me; "magazine gift for best friend"</td><td><em>Koe Aur Dooja</em> ₹400</td><td>Title doesn't say "personalised magazine"</td></tr>
+      <tr><td>"chocolate message board" → for boyfriend · for dad · for friend · for teacher</td><td>Chocolate board ₹999</td><td>Strong product, one-line page</td></tr>
+      <tr><td>"string art gift" → for her · for him · birthday · wedding · <strong>portrait</strong> · teacher</td><td>Two string-art products</td><td>No portrait or teacher version</td></tr>
+      <tr><td>"stationery hamper" → under 500 · under 300 · for kids · for teachers</td><td>Kids hamper ₹1,599</td><td>Price far above the query</td></tr>
+      <tr><td>"corporate diwali gifts" → for employees · under 500 · under 1000 · vendors; "diwali gifts for employees" → under 300/350/500/700 · bulk</td><td><code>/bulk-orders</code></td><td>Corporate collection is <strong>empty</strong>; no price tiers shown</td></tr>
+      <tr><td>"wedding return gifts" → under 200 · under 500 · wholesale · for guests</td><td>Mini frames ₹150</td><td>Not offered as return gifts</td></tr>
+      <tr><td>"customized gifts jaipur", "handmade gifts in jaipur", "gift shop jaipur raja park / mansarovar"</td><td>Nothing local</td><td>No Jaipur page, no Maps presence</td></tr>
+      <tr><td>"farewell gift for colleague", "gift for teachers under 100", "long distance gifts", "memory gift"</td><td>Scrapbook, magazine, frames</td><td>No pages for these</td></tr>
+    </tbody>
+  </table></div>
+  <p>The site shows products only by <em>type</em> (string art, hampers). Google and shoppers look by <em>who it's for</em> and <em>when</em>. Parts 2 and 4 add those pages.</p>
+
+  <h2 id="p1-3">1.3 Leaks on the site</h2>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Leak</th><th>Why it costs us</th><th>Fix · owner</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td class="n">L0</td><td><strong>Host conflict (P0).</strong> <code>googlywoogly.art</code> answers every request with a <strong>307 temporary redirect</strong> to <code>www.googlywoogly.art</code>, but every canonical tag, <code>og:url</code>, product JSON-LD <code>url</code>, all 46 sitemap URLs and <code>robots.txt</code> name the apex</td><td>The page says "the real URL is the apex"; the server says "the apex is temporarily at www". Every sitemap URL redirects, and ranking signals split across two hosts</td><td>Vercel → Settings → Domains: apex serves production, <code>www</code> → <strong>Redirect, 308 Permanent</strong> to the apex. No code change <span class="tag a">A</span></td></tr>
+      <tr><td class="n">L1</td><td><strong>9 duplicate product pages</strong> from admin "Duplicate" (<code>premium-hand-written-scrapbook-folder-copy…</code> ×6, chocolate board copy, kids hamper copy), all in the sitemap; a scrapbook page shows 7 identical scrapbooks under "You may also like"</td><td>Duplicate content splits ranking, wastes crawl budget, looks broken</td><td>Unpublish or make each genuinely distinct; 301 the copy URLs to the original <span class="tag v">V</span> <span class="tag a">A</span></td></tr>
+      <tr><td class="n">L2</td><td><strong>URLs that show a different product:</strong> <code>/products/madhubani-hand-painted-wall-plate</code> = Kinder Joy Bouquet; <code>/products/personalized-wooden-name-keychain</code> = Teddy Bear Bouquet (still asks for a "Name to engrave", says "Sheesham wood"); <code>/products/terracotta-scented-candle-trio</code> = Money Cake</td><td>Relevance destroyed; shared links read as the wrong product; wrong personalisation prompt</td><td>Rename slugs in the editor (it already writes a 301); fix label, materials, care <span class="tag v">V</span></td></tr>
+      <tr><td class="n">L3</td><td><strong>Seed testimonials on the homepage</strong> (Madhubani plate, wedding dinner set, candles — products we don't sell)</td><td>A shopper who checks finds nothing; trust collapses where it should build</td><td>6 real reviews: first name, city, product, one concrete line <span class="tag v">V</span></td></tr>
+      <tr><td class="n">L4</td><td><strong>9 of 13 homepage category tiles open empty pages</strong>; bouquets sit under Hampers; Corporate collection 0 items; Diwali collection 2 items</td><td>Dead ends on the most-clicked surface; empty pages indexed</td><td>Move bouquets; auto-hide empty categories <span class="tag a">A</span>; fill Diwali and Corporate <span class="tag v">V</span></td></tr>
+      <tr><td class="n">L5</td><td>Titles repeat the brand ("Diwali Gifting · GooglyWoogly Art · GooglyWoogly Art")</td><td>Truncated, spammy-looking results</td><td>Template appends the brand once <span class="tag a">A</span></td></tr>
+      <tr><td class="n">L6</td><td><strong>Thin or ALL-CAPS descriptions</strong> on the products that should rank (String Art Papa, Magazine, Mini Frame; Penguin Bouquet has none)</td><td>No keywords, no answers to pre-purchase questions</td><td>Rewrite with the template in 2.12 <span class="tag v">V</span></td></tr>
+      <tr><td class="n">L7</td><td>Category slug typo <code>fabrric-paintings</code></td><td>Looks careless in results</td><td>Rename + redirect <span class="tag a">A</span></td></tr>
+      <tr><td class="n">L8</td><td>Homepage "Instagram" grid is six stock/AI-style images (e.g. resin flower keychains we don't sell), not real posts</td><td>Followers notice; the section can't drive follows</td><td>Admin-managed grid of 6 real posts <span class="tag a">A</span> <span class="tag v">V</span></td></tr>
+      <tr><td class="n">L9</td><td>Counters "100+ customers · 500+ gifts · 5★" can't be verified</td><td>Unverifiable claims weaken trust</td><td>Tie to true numbers, update quarterly <span class="tag v">V</span></td></tr>
+      <tr><td class="n">L10</td><td>Free shipping above ₹2,500 vs. a ₹1,000–1,600 cart</td><td>The "free shipping" promise in the marquee applies to almost no one</td><td>₹1,499, or ₹999 during festivals <span class="tag v">V</span></td></tr>
+      <tr><td class="n">L11</td><td><strong>Crowded name:</strong> "googly woogly" suggestions belong to an old Pond's Cold Cream ad ("Googly Woogly Wooksh"; Google spells it "woosh"); "googlywoogly art" suggests "googly art". "Googly Woogly" is also a registered trademark of other owners in classes 28, 30, 35 and 41</td><td>Branded search leaks; the entity is ambiguous to Google and AI; a trademark conflict could force a rename later</td><td>Always write "GooglyWoogly Art" + domain; trademark clearance opinion this month (3.10) <span class="tag v">V</span></td></tr>
+      <tr><td class="n">L12</td><td>Handle <code>googlywoogly_arrtt</code> (2 r, 2 t) is hard to say and type</td><td>Word of mouth dies at the search box</td><td>Check if <code>googlywoogly.art</code> / <code>googlywooglyart</code> is free (followers carry over) <span class="tag v">V</span></td></tr>
+      <tr><td class="n">L13</td><td><strong>Share image is an AI mockup:</strong> <code>/og-image.jpg</code> reads "Social Media Preview Image", has gibberish menu text, shows candles, mugs and crochet, and is 1024×1024 while declared as 1200×630</td><td>It's the card WhatsApp, Instagram DMs and LinkedIn show for every homepage share</td><td>Real 1200×630 collage of three hero products + logo + "Handmade personalised gifts · Jaipur" <span class="tag v">V</span> <span class="tag a">A</span></td></tr>
+      <tr><td class="n">L14</td><td><strong>"Meet the Artist" photo looks AI-generated or stock</strong> (studio-lit pink wall, clay pieces not in the catalog)</td><td>If it isn't Vanshika, the homepage shows an invented founder exactly where "a real person made this" is the reason to buy</td><td>Real photo of Vanshika at her desk, used everywhere <span class="tag v">V</span></td></tr>
+      <tr><td class="n">L15</td><td>Product photos inconsistent (black letterbox bars, cluttered rooms); some show customers' faces and names (a real couple on the magazine sample, "HBD JANVY")</td><td>Lower conversion and image-search performance; using faces without written consent is a privacy risk (DPDP Act 2023)</td><td>One backdrop, window light, 1:1 and 4:5, no bars; written consent before using any customer photo <span class="tag v">V</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p1-4">1.4 Technical SEO and AI-readiness check</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Check</th><th>Status</th><th>Detail</th></tr></thead>
+    <tbody>
+      <tr><td>Crawlers can read the content</td><td><span class="tag ok">OK</span></td><td>17 crawlers tested (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User, Googlebot, bingbot, Applebot, Meta-ExternalAgent, facebookexternalhit, CCBot, Amazonbot, DuckAssistBot, Bytespider): all get the full server-rendered product page after one redirect. No firewall blocking.</td></tr>
+      <tr><td>robots.txt</td><td><span class="tag ok">OK</span></td><td>Allows crawling; blocks admin, cart, checkout, track, search, api. No AI-specific policy (everything allowed by default).</td></tr>
+      <tr><td>Structured data on products</td><td><span class="tag warn">PARTIAL</span></td><td>Product + Offer + Breadcrumb present. Made-to-order items are marked <code>PreOrder</code>, which Google reads as "not yet released" — should be <code>InStock</code> with the making time as handling time. No shipping details, return policy, ratings or reviews; <code>og:type</code> is "website".</td></tr>
+      <tr><td>Homepage</td><td><span class="tag no">MISSING</span></td><td>No JSON-LD at all (no Organization, no WebSite) and no canonical tag.</td></tr>
+      <tr><td>Other page types</td><td><span class="tag warn">PARTIAL</span></td><td>FAQPage on <code>/faq</code> (6 short answers), ItemList on listings, Service on <code>/bulk-orders</code>. About and Contact carry only breadcrumbs.</td></tr>
+      <tr><td>Canonicals for filters and search</td><td><span class="tag ok">OK</span></td><td>Sorted and filtered URLs canonicalise to the base page; <code>/search</code> is noindex.</td></tr>
+      <tr><td>Host</td><td><span class="tag no">BROKEN</span></td><td>Apex 307 → www vs. canonical apex (L0).</td></tr>
+      <tr><td>Sitemap</td><td><span class="tag warn">PARTIAL</span></td><td>46 URLs including 9 duplicates and 9 empty categories; static pages always report "modified now"; no image entries.</td></tr>
+      <tr><td>Share cards</td><td><span class="tag warn">PARTIAL</span></td><td>Product pages use the product photo. Category, About, Contact and FAQ have no image; homepage uses the mockup (L13).</td></tr>
+      <tr><td>llms.txt / facts page / press page</td><td><span class="tag no">MISSING</span></td><td>None exist.</td></tr>
+      <tr><td>Speed</td><td><span class="tag ok">OK</span></td><td>≈0.25 s server response in-region (June measurement). Core Web Vitals: check Search Console's report once the host is fixed.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p1-5">1.5 Brand and trust check</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Asset</th><th>Today</th><th>Verdict</th></tr></thead>
+    <tbody>
+      <tr><td>Name</td><td>Playful, memorable; a Pond's ad owns the search suggestions; "Googly Woogly" is registered by others in four trademark classes</td><td>Keep for now, pending a trademark clearance opinion (3.10). Always use the full name "GooglyWoogly Art".</td></tr>
+      <tr><td>Logo</td><td>Line-drawn gift box on pastel brush strokes, plain sans-serif; no googly eyes</td><td>Generic — could be any gift shop. Redesign around the googly eye (3.3).</td></tr>
+      <tr><td>Colour</td><td>Pastel pink, mint, yellow (logo); theme pink <code>#FF8FAB</code></td><td>Good base. Fix one pink and one dark accent.</td></tr>
+      <tr><td>Founder presence</td><td>About page story is real and warm; homepage photo looks AI/stock</td><td>Replace the photo; make Vanshika visible everywhere (3.5).</td></tr>
+      <tr><td>Proof</td><td>Seed testimonials, unverifiable counters, simulated Instagram grid</td><td>Replace with real reviews, real numbers, real posts.</td></tr>
+      <tr><td>Product photography</td><td>Real and authentic, but inconsistent</td><td>Standardise (L15).</td></tr>
+      <tr><td>Signature ritual / packaging</td><td>Not documented</td><td>Create one (3.3, 3.8).</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p1-6">1.6 What search engines and AI assistants know about us</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Source</th><th>Finding (11 Oct 2026)</th><th>Why it matters</th></tr></thead>
+    <tbody>
+      <tr><td>Google</td><td>Search Console is DNS-verified; index coverage not visible from outside</td><td>Read the <em>Pages</em> report first. Google's index feeds AI Overviews, AI Mode and Gemini.</td></tr>
+      <tr><td>Bing</td><td>No pages returned for <code>site:googlywoogly.art</code>; the brand query returns unrelated results</td><td>Bing's index feeds Copilot and DuckDuckGo, and is one of the sources behind other assistants' live answers (5.2).</td></tr>
+      <tr><td>Common Crawl</td><td>No captures in the September 2026 crawl (CC-MAIN-2026-39)</td><td>Common Crawl is a training source for many language models. Absent there means absent from what most models learn.</td></tr>
+      <tr><td>Wayback Machine</td><td>No captures</td><td>A sign that almost nothing links to the site yet.</td></tr>
+      <tr><td>Brand search</td><td>"googly woogly" → the Pond's Cold Cream ad; "googlywoogly art" → "googly art"</td><td>Without consistent entity signals, people and assistants can confuse us.</td></tr>
+      <tr><td>Third-party mentions</td><td>No press, directory, marketplace or review-site mentions found</td><td>Assistants recommend brands that other sources talk about. We have to create that evidence (4.5, 5.5).</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><span class="h">What this means</span>
+    <p>Today an AI assistant asked "where can I buy a handmade scrapbook in India?" or "best customised gift shop in Jaipur" has no source that names GooglyWoogly Art, so it can't recommend us. Parts 4 and 5 build that evidence: pages that answer the question, listings and mentions on sites assistants read, reviews, and consistent facts.</p>
+  </div>
+</section>
+
+
+<!-- PART 2 -->
+<section class="newpage" id="p2">
+  <div class="part-kicker">Part 2</div>
+  <h1 class="part">The first 12 months: the organic growth engine</h1>
+  <p class="part-intro">Plug the leaks, then work the Indian gifting calendar four weeks ahead of demand with a daily content engine, WhatsApp closing, corporate outreach and a loop that turns every recipient into the next buyer.</p>
+
+  <h2 id="p2-1">2.1 Four engines, one scorecard</h2>
+  <div class="grid2">
+    <div class="card"><div class="ct">1 · Create demand</div><p>Instagram Reels built to be <em>sent</em>, YouTube Shorts, WhatsApp Status, creator barter, collab posts with customers.</p></div>
+    <div class="card"><div class="ct">2 · Capture demand</div><p>Google pages for how India searches (person × occasion × budget), Pinterest seeded a quarter ahead, a Jaipur same-day page.</p></div>
+    <div class="card"><div class="ct">3 · Convert</div><p>No dead ends, real reviews, "order by" dates on every product, a ready-to-ship shelf, WhatsApp replies within 2 hours.</p></div>
+    <div class="card"><div class="ct">4 · Loop</div><p>Insert card + QR in every parcel, reaction-video ask, review ask, occasion reminders, repeat corporate accounts.</p></div>
+  </div>
+  <p><strong>North star:</strong> confirmed orders per week. <strong>Positioning to repeat everywhere:</strong> handmade, personalised gifts from a Jaipur studio — made for your person, by a real person, delivered across India.</p>
+  <p><strong>Content pillars (weekly mix):</strong> making and process (3) · gift ideas addressed to a person, built to be sent (2) · reactions and customer stories (1) · founder and studio life (1) · proof in Stories every day.</p>
+
+  <h2 id="p2-2">2.2 Week 1 · Mon 12 → Sun 18 Oct: fix the leaks, open the channels</h2>
+  <p>Nothing later pays off until this is done.</p>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Step</th><th>Owner</th><th>Done when</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td class="n">0.0</td><td><strong>Host fix (L0)</strong> in Vercel Domains; resubmit the sitemap; URL-inspect 3 pages in Search Console</td><td><span class="tag a">A</span></td><td><code>curl -I</code> apex → 200; www → 308 to apex</td></tr>
+      <tr><td class="n">0.1</td><td>Rename the 3 mismatched slugs → <code>kinder-joy-chocolate-bouquet</code>, <code>teddy-bear-bouquet</code>, <code>currency-note-money-cake</code>; fix personalisation label, materials, care</td><td><span class="tag v">V</span></td><td>Old URLs 301 to new; pages read correctly</td></tr>
+      <tr><td class="n">0.2</td><td>Resolve the 9 duplicates (unpublish or make distinct) + 301s</td><td><span class="tag v">V</span> <span class="tag a">A</span></td><td>Sitemap lists each product once</td></tr>
+      <tr><td class="n">0.3</td><td>Re-categorise: bouquets → <strong>Bouquets</strong>; scrapbook, magazine, chocolate board → new <strong>Personalised Keepsakes</strong></td><td><span class="tag v">V</span></td><td>No product in the wrong category</td></tr>
+      <tr><td class="n">0.4</td><td>Auto-hide empty categories from home, menu, sitemap; fix <code>fabrric-paintings</code></td><td><span class="tag a">A</span></td><td>Only populated tiles show</td></tr>
+      <tr><td class="n">0.5</td><td>Brand appended once in titles</td><td><span class="tag a">A</span></td><td>No double brand</td></tr>
+      <tr><td class="n">0.6</td><td>Real testimonials, true counters, <strong>real founder photo</strong>, <strong>real share image</strong> (L3, L9, L13, L14)</td><td><span class="tag v">V</span> <span class="tag a">A</span></td><td>No stock, AI or seed content left on the homepage</td></tr>
+      <tr><td class="n">0.7</td><td>Rewrite 6 hero product pages with the template in 2.12; 3+ photos and a 10–20 s clip each</td><td><span class="tag v">V</span></td><td>≥150 words, search phrase in title/H1/first line, size, lead time, FAQs</td></tr>
+      <tr><td class="n">0.8</td><td>Fill <strong>Diwali</strong> (string art, money cake, hampers, frame sets) and <strong>Corporate</strong> (₹299 / ₹499 / ₹999 per unit, MOQ 25)</td><td><span class="tag v">V</span></td><td>Both ≥6 items with descriptions</td></tr>
+      <tr><td class="n">0.9</td><td>Free-shipping threshold (G-2); cart shows "₹X away from free shipping"</td><td><span class="tag v">V</span> <span class="tag a">A</span></td><td>Marquee, cart, policy agree</td></tr>
+      <tr><td class="n">0.10</td><td>Organization + WebSite JSON-LD on the homepage; shipping details on offers (full list in 4.1)</td><td><span class="tag a">A</span></td><td>Rich Results Test passes</td></tr>
+      <tr><td class="n">0.11</td><td>Search Console: confirm both are Owners, read <em>Pages</em>. Add <strong>Bing Webmaster Tools</strong> (import from Search Console), submit sitemap, request indexing</td><td><span class="tag a">A</span></td><td>Sitemaps "Success"; Bing lists the homepage</td></tr>
+      <tr><td class="n">0.12</td><td><strong>Instagram</strong>: Business account, category "Gift Shop", name field "GooglyWoogly Art · Handmade Gifts Jaipur", bio "Handmade personalised gifts · Jaipur → all India 🇮🇳 · Order on the site or DM · ships in 3–7 days", link → <code>googlywoogly.art/links</code>; Highlights: Reviews · How to order · Papa · Couples · Corporate · Jaipur same-day · Behind the scenes</td><td><span class="tag v">V</span></td><td>Live</td></tr>
+      <tr><td class="n">0.13</td><td>Facebook Page linked to Instagram (needed for the catalog)</td><td><span class="tag v">V</span></td><td>Linked</td></tr>
+      <tr><td class="n">0.14</td><td><strong>WhatsApp Business</strong>: profile, catalog of all 12 products, greeting/away messages, quick replies (<code>/how</code> <code>/pay</code> <code>/lead</code> <code>/track</code>), labels (New lead · Quote sent · Confirmed · In production · Shipped · Review asked · Repeat)</td><td><span class="tag v">V</span></td><td>A stranger sending "hi" gets the whole flow without typing</td></tr>
+      <tr><td class="n">0.15</td><td><strong>Pinterest Business</strong>: claim the site, Rich Pins on, 10 boards named with search terms, first 30 pins (the Verified Merchant Program is wait-listed in India — don't wait)</td><td><span class="tag v">V</span> <span class="tag a">A</span></td><td>Site claimed</td></tr>
+      <tr><td class="n">0.16</td><td>YouTube channel (3 Shorts) · LinkedIn founder headline + company page · Threads</td><td><span class="tag v">V</span></td><td>Live</td></tr>
+      <tr><td class="n">0.17</td><td>Google Business Profile — <strong>only if</strong> Jaipur hand-delivery or pickup is real (G-4); create as a service-area business with hidden address</td><td><span class="tag v">V</span></td><td>Verified, or an explicit "no"</td></tr>
+      <tr><td class="n">0.18</td><td>UTM links for bio, story, reel, status, pin, email (6.2)</td><td><span class="tag a">A</span></td><td>Documented</td></tr>
+      <tr><td class="n">0.19</td><td>Assets: 20 clean product photos + 20 in-hand shots; 60 s of process footage for every order from now on; 15-second founder intro clip; A6 insert card with QR</td><td><span class="tag v">V</span></td><td>Content bank started</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p2-3">2.3 Phase 1 · Diwali and Bhai Dooj sprint · Mon 19 Oct → Tue 10 Nov</h2>
+  <p><strong>Dates (Drik Panchang):</strong> Karwa Chauth Wed 28 Oct · Dhanteras Fri 6 Nov · <strong>Diwali Sun 8 Nov</strong> · Bhai Dooj Tue 10 Nov · Children's Day Sat 14 Nov. <strong>Pan-India cut-offs:</strong> Karwa Chauth Thu 22 Oct, Diwali Thu 29 Oct, Bhai Dooj Sat 31 Oct; after that sell ready-to-ship and Jaipur same-day only.</p>
+  <ul>
+    <li><strong>Offer.</strong> Diwali set: string art, money cake, mini-frame set of 3 at ₹399 (new entry price), hampers, corporate tiers. Bhai Dooj set: chocolate board "bhai/behen", Kinder Joy mini ₹499, scrapbook. Karwa Chauth: teddy bouquet, scrapbook, magazine "cover story: us". A <strong>ready-to-ship shelf</strong> of ~20 units marked in stock ("ships in 24 h").</li>
+    <li><strong>Content.</strong> 1 Reel a day from Mon 19 Oct (batch-shot on Sundays), 3–5 Stories, daily WhatsApp Status, 5 pins a day, every Reel also a YouTube Short. Series: "Making N hampers for a Jaipur startup in 48 h" · "Diwali gifts for employees under ₹500, handmade" · "Money cake, but legal" · "What ₹1,599 buys your Papa this Diwali". Email: "Diwali cut-offs + 3 gifts that ship in 24 h" (Thu 22 Oct).</li>
+    <li><strong>Corporate.</strong> One-page sheet: 3 tiers (₹299 frame + card / ₹499 chocolate board / ₹999 hamper), MOQ 25, branding, 7–10 days, GST invoice on request. Send to 50 Jaipur contacts: startups and IT offices, coworking spaces, schools, clinics, CA and law firms, wedding planners. Walk in with 3 samples to the 10 nearest. Stop quoting new Diwali work Fri 30 Oct.</li>
+    <li><strong>Engineering.</strong> Occasion pages <code>/gifts/…</code> (diwali, bhai-dooj, karwa-chauth, for-papa, for-boyfriend, for-girlfriend, under-500, corporate-diwali) · "order by" banner on product and cart · own link page <code>/links</code> · real Instagram grid · orders-by-source report <span class="tag a">A</span></li>
+    <li><strong>Exit.</strong> Orders shipped on time; ≥21 Reels; 150+ pins; corporate sheet sent to 50; occasion pages indexed.</li>
+  </ul>
+
+  <h2 id="p2-4">2.4 Phase 2 · Weddings, Christmas, New Year · Wed 11 Nov → Sun 10 Jan</h2>
+  <p><strong>Dates:</strong> Dev Uthani Ekadashi Fri 20 Nov (weddings resume; peak to ≈ mid-Dec, then a pause to ≈ 14 Jan — approximate, check muhurats) · Christmas Fri 25 Dec · New Year Fri 1 Jan · Lohri Wed 13 Jan · Makar Sankranti Thu 14 Jan · Republic Day Tue 26 Jan.</p>
+  <ul>
+    <li><strong>Offer.</strong> Jaipur is a wedding city: money cake (shagun), mini-frame return gifts at ₹149–199 in lots of 25+, couple magazine cover, scrapbook "our story". Secret Santa under ₹500, office New Year hampers, "2026 memory" scrapbook. Launch the <strong>₹499 line</strong>: Kinder Joy mini, A5 chocolate board, single-panel scrapbook card.</li>
+    <li><strong>Content.</strong> "Return gifts under ₹200 guests actually keep" · "A money cake for a Jaipur wedding, start to finish" · "Secret Santa under ₹500, handmade" · "Every gift I made in 2026". From <strong>1 Dec</strong>, 10 Valentine's pins a day (pins need 6–10 weeks to gain traction). First long YouTube video: "A Diwali order from DM to delivery".</li>
+    <li><strong>SEO assets.</strong> 10 guides, reviews on product pages, "Drop a hint" WhatsApp button, product feeds, <code>/jaipur</code> page (details in Part 4).</li>
+    <li><strong>Exit.</strong> ≥8 occasion pages + 10 guides indexed; ≥15 genuine reviews; ready-to-ship shelf proven; ≥500 Valentine's pins seeded by 10 Jan.</li>
+  </ul>
+
+  <h2 id="p2-5">2.5 Phase 3 · The Valentine's week machine · Mon 11 Jan → Sun 14 Feb</h2>
+  <p>Rose Day Sun 7 Feb · Propose 8 · Chocolate 9 · Teddy 10 · Promise 11 · Hug 12 · Kiss 13 · <strong>Valentine's Day Sun 14 Feb</strong>. The best week of the year for this catalog.</p>
+  <ul>
+    <li><strong>One product per day</strong> (content and landing page follow it): mini frame "rose" → magazine "will you?" → chocolate board → teddy bouquet → scrapbook of promises → penguin bouquet → A5 chocolate board → the 7-day box (pre-order ₹2,999–3,999).</li>
+    <li><strong>Cut-offs:</strong> pan-India <strong>Wed 3 Feb</strong> (dispatch 4–9 Feb); Jaipur same-day until Sat 13 Feb; ready-to-ship while stock lasts. Cap personalised orders per day (e.g. 8) and show "slots left" — scarcity that is true.</li>
+    <li><strong>Creators:</strong> 6 micro-creators (couples, college, relationships; 3k–30k followers) receive the 7-day box in the first week of January: one collab Reel + 2 Stories with link sticker, paid-partnership label, UTM + code word.</li>
+    <li><strong>WhatsApp broadcasts</strong> to opted-in past customers on 20 Jan, 1 Feb, 8 Feb; the same rhythm by email.</li>
+  </ul>
+
+  <h2 id="p2-6">2.6 Phases 4–5 · Compounding and festive 2027</h2>
+  <ul>
+    <li><strong>15 Feb → 30 Jun 2027.</strong> Women's Day Mon 8 Mar (team gifts) · Holi Mon 22 Mar · farewell and graduation season Mar–May · <strong>Mother's Day Sun 9 May</strong> (String Art "Mumma") · <strong>Father's Day Sun 20 Jun</strong> (String Art "Papa", first-salary bundle) · weddings Apr–early Jul · onboarding kits for HR in April. Monthly Jaipur pop-up or workshop; 4–6 creator sends a month; tagged library of reaction videos.</li>
+    <li><strong>1 Jul → 14 Nov 2027.</strong> Friendship Day Sun 1 Aug · Hariyali Teej Wed 4 Aug · <strong>Raksha Bandhan Mon 16 Aug</strong> (content from Mon 12 Jul, pan-India cut-off Thu 5 Aug) · Teachers' Day Sun 5 Sep · Daughters' Day Sun 26 Sep · Dussehra Sat 9 Oct · Karwa Chauth Mon 18 Oct · Dhanteras Tue 26 Oct · <strong>Diwali Thu 28 Oct</strong> · Bhai Dooj Sat 30 Oct. Corporate Diwali outreach starts <strong>Wed 1 Sep</strong> with 2026 case studies; aim for 5 repeat accounts.</li>
+  </ul>
+
+  <h2 id="p2-7">2.7 Occasion calendar · Oct 2026 → Nov 2027</h2>
+  <p class="small">Dates verified with Drik Panchang unless marked ≈. Rules: content starts 28 days before · pan-India orders close 10 days before (2–5 days to make + 3–6 to ship) · Jaipur same-day until the day before · ready-to-ship while stock lasts.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Date</th><th>Occasion</th><th>Who → whom · hero products</th><th>Content from</th><th>Pan-India cut-off</th></tr></thead>
+    <tbody>
+      <tr><td class="d">Wed 28 Oct 2026</td><td>Karwa Chauth</td><td>husband ↔ wife · teddy bouquet, scrapbook, magazine</td><td class="d">now</td><td class="d">Thu 22 Oct</td></tr>
+      <tr><td class="d">Fri 6 Nov</td><td>Dhanteras</td><td>family, business · money cake, string art</td><td class="d">now</td><td class="d">Tue 27 Oct</td></tr>
+      <tr class="hl"><td class="d">Sun 8 Nov</td><td><strong>Diwali</strong></td><td>everyone + corporate · hampers, string art, tiers</td><td class="d">now</td><td class="d">Thu 29 Oct</td></tr>
+      <tr><td class="d">Tue 10 Nov</td><td>Bhai Dooj</td><td>siblings · chocolate board, Kinder Joy mini</td><td class="d">now</td><td class="d">Sat 31 Oct</td></tr>
+      <tr><td class="d">Sat 14 Nov</td><td>Children's Day</td><td>parents, schools → kids · stationery hamper</td><td class="d">Mon 19 Oct</td><td class="d">Wed 4 Nov</td></tr>
+      <tr><td class="d">Fri 20 Nov → ≈15 Dec</td><td>Wedding season I</td><td>couples, families, planners · money cake, return gifts</td><td class="d">Mon 26 Oct</td><td class="d">D−10</td></tr>
+      <tr><td class="d">Fri 25 Dec</td><td>Christmas · Secret Santa</td><td>friends, offices · under-₹500 set</td><td class="d">Fri 27 Nov</td><td class="d">Tue 15 Dec</td></tr>
+      <tr><td class="d">Fri 1 Jan 2027</td><td>New Year</td><td>offices, clients · hampers, memory scrapbook</td><td class="d">Fri 4 Dec</td><td class="d">Tue 22 Dec</td></tr>
+      <tr><td class="d">13–14 Jan</td><td>Lohri · Makar Sankranti</td><td>family · mini hampers, frames</td><td class="d">Thu 17 Dec</td><td class="d">Mon 4 Jan</td></tr>
+      <tr><td class="d">Tue 26 Jan</td><td>Republic Day week</td><td>companies → staff · branded minis</td><td class="d">Tue 29 Dec</td><td class="d">Sat 16 Jan</td></tr>
+      <tr class="hl"><td class="d">Sun 7 → Sun 14 Feb</td><td><strong>Valentine's week</strong></td><td>partners · one product a day, 7-day box</td><td class="d">Mon 11 Jan</td><td class="d">Wed 3 Feb</td></tr>
+      <tr><td class="d">Mon 8 Mar</td><td>Women's Day</td><td>companies → teams · frames, boards</td><td class="d">Mon 8 Feb</td><td class="d">Fri 26 Feb</td></tr>
+      <tr><td class="d">Mon 22 Mar</td><td>Holi</td><td>family, friends · colourful minis</td><td class="d">Mon 22 Feb</td><td class="d">Fri 12 Mar</td></tr>
+      <tr><td class="d">Mar → May</td><td>Farewell, graduation</td><td>students, colleagues · scrapbooks, magazines</td><td class="d">Mon 1 Mar</td><td class="d">rolling</td></tr>
+      <tr><td class="d">≈ Apr → early Jul</td><td>Wedding season II</td><td>as above</td><td class="d">Mon 15 Mar</td><td class="d">rolling</td></tr>
+      <tr class="hl"><td class="d">Sun 9 May</td><td><strong>Mother's Day</strong></td><td>children → mothers · String Art "Mumma"</td><td class="d">Mon 12 Apr</td><td class="d">Thu 29 Apr</td></tr>
+      <tr class="hl"><td class="d">Sun 20 Jun</td><td><strong>Father's Day</strong></td><td>children → fathers · String Art "Papa"</td><td class="d">Mon 24 May</td><td class="d">Thu 10 Jun</td></tr>
+      <tr><td class="d">Sun 1 Aug</td><td>Friendship Day</td><td>friends · magazine "best friend edition"</td><td class="d">Mon 5 Jul</td><td class="d">Thu 22 Jul</td></tr>
+      <tr><td class="d">Wed 4 Aug</td><td>Hariyali Teej</td><td>husband → wife · teddy bouquet, scrapbook</td><td class="d">Wed 7 Jul</td><td class="d">Sun 25 Jul</td></tr>
+      <tr class="hl"><td class="d">Mon 16 Aug</td><td><strong>Raksha Bandhan</strong></td><td>siblings · chocolate board "bhai", Kinder Joy mini, hamper</td><td class="d">Mon 12 Jul</td><td class="d">Thu 5 Aug</td></tr>
+      <tr><td class="d">Wed 25 Aug</td><td>Janmashtami</td><td>family · mini frames</td><td class="d">Wed 28 Jul</td><td class="d">Sun 15 Aug</td></tr>
+      <tr><td class="d">≈ Sat 4 Sep</td><td>Ganesh Chaturthi (verify)</td><td>family, home · frames</td><td class="d">Mon 9 Aug</td><td class="d">≈ 25 Aug</td></tr>
+      <tr><td class="d">Sun 5 Sep</td><td>Teachers' Day</td><td>students, schools → teachers · boards, frame lots</td><td class="d">Mon 9 Aug</td><td class="d">Thu 26 Aug</td></tr>
+      <tr><td class="d">Sun 26 Sep</td><td>Daughters' Day</td><td>parents → daughters · magazine, scrapbook</td><td class="d">Mon 30 Aug</td><td class="d">Thu 16 Sep</td></tr>
+      <tr><td class="d">Sun 3 Oct</td><td>"Boyfriend Day" (real search volume)</td><td>partners · magazine, board</td><td class="d">Mon 6 Sep</td><td class="d">Thu 23 Sep</td></tr>
+      <tr><td class="d">≈ 30 Sep–8 Oct · Sat 9 Oct</td><td>Navratri · Dussehra</td><td>family · frames, décor</td><td class="d">Mon 6 Sep</td><td class="d">Mon 20 Sep</td></tr>
+      <tr><td class="d">Mon 18 Oct</td><td>Karwa Chauth</td><td>as 2026</td><td class="d">Mon 20 Sep</td><td class="d">Fri 8 Oct</td></tr>
+      <tr class="hl"><td class="d">Tue 26 · Thu 28 · Sat 30 Oct</td><td>Dhanteras · <strong>Diwali</strong> · Bhai Dooj</td><td>as 2026 + repeat corporate</td><td class="d">1 Sep B2B · 27 Sep</td><td class="d">Mon 18 Oct</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p2-8">2.8 The daily engine (≈ 90 minutes)</h2>
+  <div class="grid2">
+    <div class="card"><div class="ct">Every day</div><ul><li>1 Reel from Sunday's batch</li><li>3–5 Stories: packing, poll, countdown, review, "ready to ship today"</li><li>1 WhatsApp Status: one product, one price, "reply ORDER"</li><li>15 min of real comments on 10 bigger gifting, wedding and Jaipur creators within 30 min of their posting</li><li>Reply to every DM and comment within 2 h; move buyers to WhatsApp</li><li>Schedule tomorrow's 5 pins; film today's orders</li></ul></div>
+    <div class="card"><div class="ct">Weekly and monthly</div><ul><li><strong>Sunday (2–3 h):</strong> shoot 7 Reels, write hooks and captions, check the next cut-off</li><li><strong>Monday (45 min):</strong> scorecard, Search Console, remake the 2 best Reels as variants, schedule pins and posts</li><li><strong>Monthly:</strong> 1 long YouTube video · 4–6 creator sends · 10–20 corporate messages · 2 guides + 2 occasion pages with Amar · at most one co-giveaway · update counters and testimonials</li></ul></div>
+  </div>
+  <p><strong>How Reels get reach:</strong> watch time, likes per reach and <strong>sends per reach</strong> (DM shares) — sends are the strongest route to non-followers. So every gift idea is addressed to a person ("send this to the one who still gifts mugs") and the call to action is "send" or "save". Use <strong>Trial Reels</strong> for every new hook. Structure: finished piece in hand in the first second → hook text → process at 2–4× speed with 2–3 scene changes → 3-second packing or reaction ending. 20–35 s, captions always.</p>
+  <p><strong>Hook bank:</strong>
+    <span class="pill">POV: tumne Papa ke liye kuch khud banwaya</span><span class="pill">A ₹400 gift that beats a ₹4,000 one</span><span class="pill">I turned their love story into a magazine cover</span><span class="pill">Reading your letter… in chocolates 🍫</span><span class="pill">This is what ₹999 of handwritten love looks like</span><span class="pill">Packing order #___ for a boyfriend in Pune who forgot the anniversary</span><span class="pill">Jaipur se Bengaluru tak — handmade, 4 din me</span><span class="pill">Don't gift a mug. Gift this.</span><span class="pill">String art takes 300 nails. Watch all of them.</span><span class="pill">Your first-salary gift for Papa, sorted.</span><span class="pill">If he forgets dates, give him this</span><span class="pill">Wedding return gifts under ₹200 that guests keep</span><span class="pill">Last-minute gift? These ship in 24 h</span><span class="pill">Rate this gift idea 1–10</span><span class="pill">He said he doesn't like gifts. Then he read this.</span></p>
+
+  <h2 id="p2-9">2.9 Channel playbooks</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Channel</th><th>Role</th><th>How to run it</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Instagram</strong></td><td>Primary demand engine</td><td>Send-optimised Reels, Trial Reels, collab posts with creators <em>and customers</em>, Broadcast Channel "GooglyWoogly Studio" (one message a day max), comment-first routine, product tags from a Meta catalog (set up; if review rejects the WhatsApp-pay model, revisit after G-1). Measure non-follower reach, sends per reach, website taps — not followers.</td></tr>
+      <tr><td><strong>WhatsApp</strong></td><td>Where money is closed</td><td>Catalog link <code>wa.me/c/916367851899</code> in bio and inserts · Status daily · broadcast lists only to people who saved the number and opted in (≤256 each; 3 messages per occasion: ideas · last date · last-minute) · a public Channel for drops · labels for every lead.</td></tr>
+      <tr><td><strong>Pinterest</strong></td><td>Evergreen gift-idea search</td><td>5–10 pins a day for 90 days, then 3–5. Title: "{product} gift for {person} — {occasion} | handmade in India | ₹{price}". Boards named with search terms. Seed a quarter ahead: Valentine's in December, Rakhi in June, Diwali in August.</td></tr>
+      <tr><td><strong>YouTube</strong></td><td>Search that lasts</td><td>Every Reel as a Short with a search title ("How to make a chocolate message board | personalised gift under ₹1000"); one long process video a month.</td></tr>
+      <tr><td><strong>LinkedIn</strong></td><td>Corporate leads</td><td>2 posts a week (delivered case, process, HR budget tip); 10 messages a day in the 3 weeks before each B2B window; always offer a sample.</td></tr>
+      <tr><td><strong>Email</strong></td><td>Owned list</td><td>"Studio Letter" every 2 weeks; 3-email occasion sequences. Move to a free sender (e.g. Brevo) when the list outgrows Gmail SMTP.</td></tr>
+      <tr><td><strong>Marketplaces</strong></td><td>Later, with eyes open</td><td>Etsy reopened to Indian sellers in 2025 for <em>international</em> sales only (USD via Payoneer, GSTIN needed); Amazon Karigar needs GSTIN; Meesho is a price race. Personalised work stays on our site and WhatsApp.</td></tr>
+      <tr><td><strong>Communities</strong></td><td>Light touch</td><td>Reddit and Quora gift-idea threads: genuinely useful answers, brand in profile, links only where allowed. 30 min a week.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p2-10">2.10 The hack list — legal, ranked by impact ÷ effort</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Hack</th><th>Why it works</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Recipient loop:</strong> insert card + QR in every parcel, ₹100 off <em>their</em> first order</td><td>The receiver just experienced the product and gives gifts too</td></tr>
+      <tr><td><strong>Reaction-video ask</strong> in the delivery message; post it as a collab with the sender</td><td>Highest watch time in gifting; free reach into the sender's network</td></tr>
+      <tr><td><strong>"Packing order #N for…"</strong> daily series</td><td>Episodic, proof of a living business, buyers share "my order"</td></tr>
+      <tr><td><strong>Gift ideas addressed to a person</strong></td><td>Sends per reach is the top signal for non-followers</td></tr>
+      <tr><td><strong>Trial Reels</strong> for every hook</td><td>Free A/B testing on non-followers</td></tr>
+      <tr><td><strong>"Drop a hint"</strong> WhatsApp button on product pages</td><td>A wishlist without accounts; every tap reaches a buyer</td></tr>
+      <tr><td><strong>"Order by {date}"</strong> countdown on product and cart</td><td>Turns lead time into urgency; kills "will it arrive?" DMs</td></tr>
+      <tr><td><strong>Ready-to-ship shelf</strong> of 3 products</td><td>Captures last-minute searches</td></tr>
+      <tr><td><strong>Person × occasion × budget pages</strong></td><td>Matches how India searches</td></tr>
+      <tr><td><strong>Pinterest a quarter ahead</strong></td><td>Evergreen traffic, little Indian handmade competition</td></tr>
+      <tr><td><strong>Collab posts with customers</strong></td><td>Their followers are our best lookalike audience</td></tr>
+      <tr><td><strong>WhatsApp Status as a second feed</strong></td><td>Highest view rate of anything we own; no algorithm</td></tr>
+      <tr><td><strong>Comment-first</strong> on bigger creators within 30 min</td><td>Borrowed attention from relevant audiences</td></tr>
+      <tr><td><strong>Micro-creator barter</strong> with paid-partnership label + UTM</td><td>Cheap, attributable reach; the label is required and adds credibility</td></tr>
+      <tr><td><strong>Jaipur same-day + pickup</strong></td><td>A real local moat for Maps and wedding planners</td></tr>
+      <tr><td><strong>Wedding planners and decorators</strong></td><td>Repeat buyers of money cakes and return gifts</td></tr>
+      <tr><td><strong>"Sample on us"</strong> corporate outreach 3 weeks before each B2B window</td><td>One ₹499 sample converts to 25–200 units</td></tr>
+      <tr><td><strong>Own link page</strong> <code>/links</code></td><td>Our analytics, our domain, every button tagged</td></tr>
+      <tr><td><strong>₹399–499 entry price</strong> in every category</td><td>"Under 500" dominates the searches</td></tr>
+      <tr><td><strong>"Edition" naming</strong> (Bhai, Papa, First-salary)</td><td>One product ranks and converts for many searches</td></tr>
+      <tr><td><strong>True scarcity</strong> ("8 slots left this week")</td><td>Urgency without lying; protects quality</td></tr>
+      <tr><td><strong>Reply to comments with a Reel</strong></td><td>FAQ becomes reach</td></tr>
+      <tr><td><strong>Year-end recap</strong> "every gift I made"</td><td>Save and send magnet; product research</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout red"><span class="h">Do not do (platform rules or Indian law)</span>
+    <p>Buying followers, likes or views · engagement pods · unsolicited bulk WhatsApp · fake or paid-for-positive reviews, or star ratings not backed by real on-page reviews · calling anything handmade that isn't · using Kinder, Ferrero or Cadbury logos as our branding (naming the chocolate is fine) · stapling, pinning, gluing or writing on currency notes in money cakes (RBI Clean Note Policy — use clips) · scraping or mass-DMing competitors' followers · thin "doorway" pages · fake countdown timers or false scarcity (CCPA dark-pattern guidelines, 2023) · purchase-required lucky draws (use skill-judged contests) · hiding the business identity, address or grievance contact (Consumer Protection (E-Commerce) Rules, 2020).</p>
+  </div>
+
+  <h2 id="p2-11">2.11 Scripts</h2>
+  <div class="script"><span class="k">WhatsApp · order received</span>Hi {name}! Vanshika here from GooglyWoogly Art 🎁 Got your order {GW-…} for {product}. Please send {names / photos / letter}. It'll be ready by {date} and reach {city} by {date}. Pay via UPI {id} or link — once paid I start making it ✨</div>
+  <div class="script"><span class="k">WhatsApp · in production / shipped</span>Started yours today — here's a peek 👀 {photo}. Dispatching {date}. · On its way! Track: {link}. Expected {date}. Could I ask a tiny favour once it arrives? 🙏</div>
+  <div class="script"><span class="k">WhatsApp · 2 days after delivery</span>Hope {recipient} loved it! 🥹 Two quick things: (1) a 1-line review I can put on the site (name + city ok?), and (2) if you filmed their reaction, send it over — I'll feature it and make you a collaborator so your friends see it. Either one gets you ₹100 off the next gift. Thank you for supporting a small Jaipur studio 💛</div>
+  <div class="script"><span class="k">Insert card (A6)</span>Made by hand in Jaipur, for you. Scan to watch it being made [QR] · Post the reaction and tag @googlywoogly_arrtt (2 r, 2 t) → ₹100 off your next gift · googlywoogly.art · WhatsApp +91 63678 51899</div>
+  <div class="script"><span class="k">Creator barter DM</span>Hi {name}, love your {specific post}. I'm Vanshika — I handmake personalised gifts in Jaipur (GooglyWoogly Art). I'd love to make you {product} with {personalisation}, no strings beyond one collab Reel + 2 Stories with the link sticker (and the paid-partnership tag, as Instagram asks). Your followers get free gift wrap with code {NAME}. Can I send it this week?</div>
+  <div class="script"><span class="k">Corporate pitch</span>Hi {name}, I'm Vanshika — I run GooglyWoogly Art, a small Jaipur studio making handmade gifts. For Diwali we do personalised sets from ₹299/unit (MOQ 25), branded with your logo, delivered in 7–10 days with GST invoice. Here's a 1-page sheet. Would a sample for {company} help? Happy to drop one by this week.</div>
+
+  <h2 id="p2-12">2.12 Product page template (150–300 words, every product)</h2>
+  <ol>
+    <li>One line that names the thing and who it's for, in the words people search: "A hand-written scrapbook folder for your boyfriend's birthday, anniversary or long-distance 'I miss you'."</li>
+    <li>What makes it ours: handmade detail, materials, size in cm, weight.</li>
+    <li>What to send us (names, 6–12 photos, your letter — or we help write it) and how (WhatsApp after ordering).</li>
+    <li>Lead time + order-by date for the next occasion.</li>
+    <li>Packaging and care.</li>
+    <li>Three FAQs: Does it ship to my city? Can I add a gift message? What if a photo is low quality?</li>
+    <li>"Made by hand in Jaipur by Vanshika Bhatia."</li>
+  </ol>
+  <p><strong>Title:</strong> {Product} – {main search phrase} (₹{price}), e.g. <em>String Art: Papa – Personalised String Art Gift for Dad (₹1,599)</em>. <strong>Meta description (≤155 characters):</strong> benefit + personalisation + lead time + Jaipur.</p>
+</section>
+
+
+<!-- PART 3 -->
+<section class="newpage" id="p3">
+  <div class="part-kicker">Part 3</div>
+  <h1 class="part">Building the brand</h1>
+  <p class="part-intro">Ads rent attention; a brand is what people remember when the moment comes. For GooglyWoogly Art that means being the name that comes to mind for "a gift that feels personal", and being unmistakable in every photo, Reel and parcel.</p>
+
+  <h2 id="p3-1">3.1 Brand platform</h2>
+  <div class="callout"><span class="h">Brand idea</span>
+    <p class="quote">Make them go googly.</p>
+    <p>The wide-eyed, can't-stop-smiling moment when someone opens a gift made just for them. It turns the name into a promise, gives every Reel its ending (the reaction), and gives customers a reason to film and send it to us.</p>
+  </div>
+  <div class="tw"><table class="kv">
+    <tbody>
+      <tr><td>Descriptor (always next to the name)</td><td>Handmade, personalised gifts from Jaipur</td></tr>
+      <tr><td>Positioning</td><td>For people who want a gift to feel personal, GooglyWoogly Art is the Jaipur studio that turns your words, names and memories into handmade keepsakes — scrapbooks, letter boards, magazine covers and string art — made by one artist for one person and delivered across India.</td></tr>
+      <tr><td>Against whom</td><td>Big gift sites (fast but generic: flowers, cakes, mugs) and anonymous Instagram sellers (personal but uncertain). We are personal <em>and</em> dependable.</td></tr>
+      <tr><td>Mission</td><td>Help people say what they mean — by hand.</td></tr>
+      <tr><td>Promise</td><td>Made by a real artist, for one person, on time.</td></tr>
+      <tr><td>Proof points</td><td>Made by Vanshika in Jaipur · delivery date shown before you order · a photo of your gift before it ships · real reactions on the Googly Moments wall · damaged pieces always replaced</td></tr>
+      <tr><td>Personality</td><td>Playful, warm, crafty, sincere — your artsy best friend who remembers everyone's birthday</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Voice</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Rule</th><th>Write</th><th>Not</th></tr></thead>
+    <tbody>
+      <tr><td>Talk like a friend helping you choose</td><td>"Forgot the anniversary? Breathe. These ship tomorrow."</td><td>"Explore our exclusive range of premium gifting solutions"</td></tr>
+      <tr><td>Specific beats cute</td><td>"300 nails, 9 hours, one name: Papa."</td><td>"Every piece is crafted with love and care" (today's String Art Papa copy)</td></tr>
+      <tr><td>Hinglish where customers use it</td><td>"Papa ke liye, haath se bana."</td><td>Forced slang</td></tr>
+      <tr><td>Warm, never guilt</td><td>"Make her go googly this Rakhi."</td><td>"Don't be the brother who forgot"</td></tr>
+      <tr><td>Honest urgency only</td><td>"Order by Thu 29 Oct for Diwali delivery."</td><td>Fake timers, "only 2 left!" when it isn't true</td></tr>
+      <tr><td>Calm type</td><td>Sentence case, max two emojis (✨🎁🥹💛)</td><td>ALL CAPS, emoji walls</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Boilerplates — use word for word everywhere</h3>
+  <p>Profiles, directories, press, marketplace bios and <code>llms.txt</code> should all say the same thing. Consistent facts are how Google and AI assistants learn what we are (Part 5.5). Add the founding year once confirmed.</p>
+  <div class="script"><span class="k">25 words</span>GooglyWoogly Art is a Jaipur studio where artist Vanshika Bhatia hand-makes personalised gifts — scrapbooks, string art, chocolate letter boards and magazine covers — delivered across India.</div>
+  <div class="script"><span class="k">60 words</span>GooglyWoogly Art is a Jaipur studio where artist Vanshika Bhatia hand-makes personalised gifts — scrapbooks, string art, chocolate letter boards, magazine covers and gift bouquets — delivered across India. Every piece is made to order for one person in 2–5 days, using the names, photos and messages the giver sends. Orders are placed at googlywoogly.art and confirmed personally on WhatsApp.</div>
+  <div class="script"><span class="k">100 words</span>GooglyWoogly Art is a Jaipur studio where artist Vanshika Bhatia hand-makes personalised gifts — scrapbooks, string art, chocolate letter boards, magazine covers and gift bouquets — delivered across India. Every piece is made to order for one person in 2–5 days, using the names, photos and messages the giver sends, so no two are alike. Customers order at googlywoogly.art and Vanshika confirms each order personally on WhatsApp, sharing a photo before it ships. The studio also makes branded corporate gifts, employee welcome kits and wedding return gifts, with GST invoices on request, and same-day hand delivery within Jaipur.</div>
+
+  <h2 id="p3-2">3.2 The moments that make people think of us</h2>
+  <p>People don't think "I need a handmade gift". They think "Papa's birthday is Sunday and I just got my first salary". Brands grow by being linked in memory to more of these moments (marketers call them <em>category entry points</em>). Each moment below gets a product, a content series, a page and a test prompt for AI assistants, so brand, SEO and AI work from <strong>one shared map</strong>.</p>
+  <div class="tw"><table>
+    <thead><tr><th>The moment (what the buyer is thinking)</th><th>Hero product</th><th>Content series</th><th>Page</th></tr></thead>
+    <tbody>
+      <tr><td>"It's tomorrow and I have nothing"</td><td>Ready-to-ship shelf, Jaipur same-day</td><td>"Ships in 24 h"</td><td><code>/gifts/ready-to-ship</code></td></tr>
+      <tr><td>"First salary — I want to thank Papa/Mumma"</td><td>String Art Papa / Mumma</td><td>"First-salary gifts"</td><td><code>/gifts/first-salary</code></td></tr>
+      <tr><td>"We're far apart" (long distance, a sibling in another city)</td><td>Scrapbook, magazine, letter board</td><td>"Arrives on time, 1,500 km away"</td><td><code>/gifts/long-distance</code></td></tr>
+      <tr><td>"I want them to know I remember everything"</td><td>Scrapbook, magazine</td><td>"Our story in 12 photos"</td><td><code>/gifts/anniversary</code></td></tr>
+      <tr><td>"I need to say sorry / say the hard thing"</td><td>Chocolate letter board</td><td>"Say it in chocolate"</td><td><code>/gifts/sorry</code></td></tr>
+      <tr><td>"Someone is leaving / I want to thank a teacher"</td><td>Scrapbook, letter board (teacher edition)</td><td>"Farewell that makes them cry (the good way)"</td><td><code>/gifts/farewell</code>, <code>/gifts/for-teacher</code></td></tr>
+      <tr><td>"Our wedding guests should remember us"</td><td>Mini-frame return gifts, money cake</td><td>"Return gifts guests keep"</td><td><code>/wedding-return-gifts</code></td></tr>
+      <tr><td>"The team needs Diwali gifts / welcome kits"</td><td>Corporate tiers, welcome kits</td><td>"Handmade at 100 units"</td><td><code>/corporate-gifting</code></td></tr>
+      <tr><td>"It's my kid's birthday / they topped the class"</td><td>Stationery hamper, Kinder Joy bouquet</td><td>"Little surprises"</td><td><code>/gifts/for-kids</code></td></tr>
+      <tr><td>"Just because, under ₹500"</td><td>Magazine, mini-frame set</td><td>"Small gifts, big googly"</td><td><code>/gifts/under-500</code></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p3-3">3.3 Distinctive assets and identity</h2>
+  <p>A distinctive asset is something people recognise as us even without the name: a shape, a colour, a sound, a ritual. The name hands us the best one for free — <strong>the googly eye</strong> — and today nothing uses it. The cover of this document shows the idea: the two <em>o</em>s of "Googly" drawn as googly eyes.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Asset</th><th>What to make</th><th>Where it appears</th><th>Cost</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Googly wordmark</strong></td><td>"GooglyWoogly Art" with the two <em>o</em>s of Googly as googly eyes, hand-drawn by Vanshika, vectorised by Amar. The eyes alone must read at favicon size.</td><td>Logo, favicon, packaging, watermark, end-cards</td><td>₹0</td></tr>
+      <tr><td><strong>Mascot "Googly"</strong></td><td>A pink gift box with googly eyes, in 6 poses: waving · reading a letter · sleeping (away message) · excited (new order) · happy-crying (reactions) · packing</td><td>Stickers, 404 page, Reel end-card, WhatsApp sticker pack; a GIPHY brand channel later (needs a website and an email on our domain)</td><td>₹0</td></tr>
+      <tr><td><strong>Real googly eyes on every parcel</strong></td><td>A pair stuck on each box so it "looks back" at the recipient</td><td>Every unboxing photo and video, forever</td><td>₹1–2 per parcel</td></tr>
+      <tr><td><strong>Colour</strong></td><td>Signature pink <code>#FF8FAB</code> + deep rose <code>#B4234F</code> for text; mint and yellow only as small accents</td><td>Site, packaging, tissue, Reel text</td><td>₹0</td></tr>
+      <tr><td><strong>Vanshika's handwriting</strong></td><td>Her own lettering for name tags, Reel titles, product labels</td><td>Everywhere text can be hand-done; impossible to copy</td><td>₹0</td></tr>
+      <tr><td><strong>Sonic sign-off</strong></td><td>A 1-second "boing" + "Made by hand, for you"</td><td>End of every Reel and Short</td><td>₹0</td></tr>
+      <tr><td><strong>Signature unboxing</strong></td><td>Kraft box · pink tissue · googly-eye seal · handwritten name tag · insert card with QR</td><td>Every order</td><td>₹8–15 per parcel</td></tr>
+      <tr><td><strong>Branded email</strong></td><td><code>hello@googlywoogly.art</code> publicly (forwarding already exists on the domain)</td><td>Site, invoices, press, directory listings</td><td>₹0</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><span class="h">Rules that make assets work</span>
+    <ul>
+      <li>Every touchpoint carries at least two assets (e.g. pink + googly eyes; wordmark + handwriting).</li>
+      <li>Don't change them for 24 months. Recognition builds through repetition; a new look every season resets it to zero.</li>
+      <li>Never borrow from the Pond's "Googly Woogly Wooksh" ad, or from the other "Googly Woogly" businesses on the trademark register (3.10). The googly-eye <em>logo</em> is also what makes our mark distinctive enough to register.</li>
+      <li>Keep a 2-page brand sheet (logo use, colours, type, tone, packaging photo) so every helper, printer and collaborator gets it right.</li>
+    </ul>
+  </div>
+
+  <h2 id="p3-4">3.4 Signature product and naming</h2>
+  <div class="grid2">
+    <div class="card"><div class="ct">Signature: the personalised magazine</div>
+      <p>Rename it <strong>"The Googly Issue — personalised magazine"</strong> (keep <em>Koe Aur Dooja</em> as an edition if customers know it). Why this one:</p>
+      <ul>
+        <li>₹400 sits inside the budget India searches most ("under 500").</li>
+        <li>Every cover is a ready-made social post the recipient shares.</li>
+        <li>It fits every moment: birthday, anniversary, farewell, teacher, parents.</li>
+        <li>It's design-heavy, so it scales better than hours of handwork.</li>
+        <li>People search "personalised magazine gift", and no Indian brand owns the term.</li>
+      </ul></div>
+    <div class="card"><div class="ct">Naming system</div>
+      <p><strong>[Product] — [Edition]</strong>: "Letter Board — Bhai Edition", "String Art — Papa Edition", "The Googly Issue — Anniversary Edition".</p>
+      <p>Branded names become searches only we can rank for ("googlywoogly letter board") and give AI assistants a specific product to recall. Four named seasonal drops a year ("The Rakhi Edit 2027").</p>
+      <p><strong>Signature credit:</strong> a small "made by GooglyWoogly Art" mark + QR on the back of every piece (magazine back cover, scrapbook last page, string-art backboard). Every gift advertises for as long as it's kept.</p></div>
+  </div>
+  <p><strong>New lines for 2027</strong>, each a brand and search asset as well as revenue: <strong>DIY kits</strong> (scrapbook and string-art kits that ship anywhere and pair with YouTube tutorials) · <strong>"Jaipur in a frame"</strong> (Hawa Mahal string art and illustrated frames for tourists and NRIs) · <strong>workshops</strong> (3.6).</p>
+
+  <h2 id="p3-5">3.5 Vanshika as the face of the brand</h2>
+  <p>In handmade gifting the maker <em>is</em> the product. Google's quality guidelines reward first-hand experience, and AI assistants describe brands through the people and facts they can find. So the founder has to be visible, findable and consistent.</p>
+  <ul>
+    <li><strong>A real person, everywhere:</strong> five standard photos (at the desk, hands making, holding a finished piece, packing, portrait), one 50-word and one 150-word bio, the same on site, Instagram, LinkedIn, YouTube and every directory.</li>
+    <li><strong>Findable as a person:</strong> a founder page <code>/about/vanshika-bhatia</code> with Person structured data linked to her profiles; her byline on every guide; "a note from Vanshika" on product pages.</li>
+    <li><strong>Content:</strong> a weekly "studio diary" Reel; one long YouTube video a month; LinkedIn twice a week for corporate buyers; the origin story ("why GooglyWoogly?") pinned on every profile.</li>
+    <li><strong>Expert voice on personal gifting:</strong> answers to journalist requests, local press Q&amp;A, Jaipur college E-cell talks, women-entrepreneur forums, small-business podcasts; a TEDx Jaipur application in 2027.</li>
+  </ul>
+
+  <h2 id="p3-6">3.6 Community and rituals</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Ritual</th><th>How it works</th><th>What it builds</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Googly Moments</strong></td><td>Customers send the recipient's reaction; we feature it in a Highlight and on a <code>/reactions</code> page (with consent). A monthly "Moment of the month" judged on creativity wins a free gift — skill-judged, never a lucky draw.</td><td>A steady stream of the best-performing content type; social proof</td></tr>
+      <tr><td><strong>Never Forget</strong></td><td>Opt-in reminders for birthdays and anniversaries, captured at checkout or on WhatsApp; a reminder 21 and 7 days before <span class="tag a">A</span></td><td>Repeat orders at the moment of need — the retention engine for a gift brand</td></tr>
+      <tr><td><strong>Gift Club</strong> (WhatsApp Community)</td><td>An announcement channel for drops and cut-offs, plus one Jaipur group for workshops and pickups. Opt-in only.</td><td>An owned audience that no algorithm can take away</td></tr>
+      <tr><td><strong>Workshops</strong></td><td>Monthly in a Jaipur café (scrapbook, letter writing, string art), 10–20 seats at ₹799–1,499; team workshops for offices</td><td>Revenue, content, local press, event-site links, real community</td></tr>
+      <tr><td><strong>Letters wall</strong></td><td>The most beautiful lines customers wrote, anonymised and with permission</td><td>Emotional proof; a page people share</td></tr>
+      <tr><td><strong>Give ₹100, get ₹100</strong></td><td>A WhatsApp-shareable referral code</td><td>Word of mouth with a reason</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p3-7">3.7 Offline presence in Jaipur</h2>
+  <ul>
+    <li><strong>Pop-ups</strong> at college fests, Diwali melas, wedding expos, FICCI FLO's India Women Trade Fair (18–20 Dec 2026) and the Jaipur Literature Festival week in late January (check stall or partner terms early). Always a QR to <code>/links?utm_source=popup</code>.</li>
+    <li><strong>Café partners:</strong> five cafés display a mini-frame set with a "made in Jaipur, scan to order" card and host the workshops.</li>
+    <li><strong>Wedding planners and photographers:</strong> a sample kit (return gift + money cake photo book) with a referral fee or bundle price.</li>
+    <li><strong>"Googly autos":</strong> with the owner's consent and a small monthly fee, a googly-eyed sticker + QR on 10 auto-rickshaws. Legal, local and very on-brand. Never stick anything on public property.</li>
+    <li><strong>One stunt a year</strong> (optional, with venue permission): e.g. the largest chocolate letter board in a Jaipur mall during Valentine's week. Local press covers this kind of thing.</li>
+  </ul>
+
+  <h2 id="p3-8">3.8 Customer experience as brand</h2>
+  <div class="grid3">
+    <div class="card"><div class="ct">Moment 1 · Confirmation</div><p>A warm WhatsApp within 2 business hours with the delivery date and what to send.</p></div>
+    <div class="card"><div class="ct">Moment 2 · Making</div><p>A photo before dispatch: "see it before it ships". Almost no competitor does this; it removes the fear of buying handmade from a stranger.</p></div>
+    <div class="card"><div class="ct">Moment 3 · Delivery</div><p>The googly-eyed box, handwritten name tag and insert card, then the D+2 message asking for a review and the reaction.</p></div>
+  </div>
+  <p><strong>Standards:</strong> dispatch on the promised date or message before it slips · damaged on arrival → replaced on a photo, no argument · repeat buyers get free gift wrap and first access to festival slots · an "Our promise" section on the About page stating all of this publicly.</p>
+</section>
+
+
+<section id="p3b">
+  <h2 id="p3-9">3.9 Reputation: reviews, press, partners, awards</h2>
+  <h3>Reviews</h3>
+  <ul>
+    <li><strong>Ask every customer, two days after delivery</strong> (script in 2.11). Point them to one place at a time: the site first (A37), then Google once a Business Profile exists, then Justdial.</li>
+    <li><strong>Reply to every review within 48 hours</strong>, good or bad, by name. A calm, specific reply to a complaint builds more trust than ten five-star reviews.</li>
+    <li><strong>Never pay or reward only positive reviews.</strong> Thanking someone with ₹100 off for <em>any</em> honest review is fine; rewarding stars is not, and fake reviews are illegal under India's consumer protection rules.</li>
+    <li>Show reviews on the product they're about, with first name, city and date. Star ratings in structured data only when real reviews exist on that page.</li>
+  </ul>
+
+  <h3>Press</h3>
+  <p><strong>Press kit</strong> at <code>/press</code>: the three boilerplates, founder bio and photos, 10 product photos, a fact sheet (founded, city, products, price range, delivery, contact), coverage so far, and one email address. Journalists use what's easy to use.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Story angle</th><th>Who it's for</th><th>When</th></tr></thead>
+    <tbody>
+      <tr><td>The Jaipur artist who turns your words into gifts (founder story)</td><td>Women-entrepreneur and small-business media, local press</td><td>Any time; strongest around Women's Day</td></tr>
+      <tr><td>"Gen Z is bringing back handwritten gifts" (trend, backed by our survey)</td><td>Lifestyle and youth media</td><td>Valentine's, Friendship Day</td></tr>
+      <tr><td>Gift-guide inclusion: Valentine's, Rakhi, Mother's Day, Diwali corporate</td><td>Gift-guide editors at lifestyle sites</td><td>Pitch 6–8 weeks ahead (print monthlies ~3 months)</td></tr>
+      <tr><td>"Is a money cake legal?" — RBI clean-note rules, with Vanshika as the expert</td><td>Explainer desks, wedding media</td><td>Wedding season, Dhanteras</td></tr>
+      <tr><td>Behind the 300 nails of a string-art portrait (craft)</td><td>Design, craft and culture media; YouTube creators</td><td>Any time</td></tr>
+      <tr><td>The India Gifting Report (data)</td><td>National business and lifestyle desks</td><td>July launch, then every festival</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Press targets — free routes first</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Outlet</th><th>Covers</th><th>How to pitch</th></tr></thead>
+    <tbody>
+      <tr><td><strong>PinkCity Post</strong> (Jaipur news site)</td><td>Local business and events; accepts press releases</td><td><code>editor@pinkcitypost.com</code></td></tr>
+      <tr><td><strong>First India</strong> (Jaipur English daily)</td><td>City news and features</td><td><code>editor@firstindia.co.in</code></td></tr>
+      <tr><td><strong>Rajasthan Patrika</strong> · <strong>Dainik Bhaskar</strong> ("City Bhaskar") (Hindi, Jaipur)</td><td>City supplements with huge local reach</td><td>Find the Jaipur city-page reporter from recent bylines; Patrika's public inbox <code>feedback@in.patrika.com</code> is for feedback, not news</td></tr>
+      <tr><td><strong>TOI "Jaipur Times"</strong></td><td>City lifestyle</td><td><code>toieditorial@timesgroup.com</code> (third-party listing, unverified) or a reporter's byline</td></tr>
+      <tr><td><strong>The Better India</strong></td><td>Women-led livelihoods, artisans</td><td><code>contact@thebetterindia.com</code></td></tr>
+      <tr><td><strong>Homegrown</strong></td><td>Crafts, homegrown brands, gift guides</td><td><code>editor@homegrown.co.in</code>, subject "STORY PITCH"</td></tr>
+      <tr><td><strong>ELLE India</strong></td><td>Homegrown-brand roundups</td><td><code>editor@ogaan.co.in</code></td></tr>
+      <tr><td><strong>Cosmopolitan India</strong></td><td>Homegrown roundups (latest Mar 2026)</td><td><code>editor@intoday.com</code> (group inbox)</td></tr>
+      <tr><td><strong>HerStory / SMBStory</strong> (YourStory)</td><td>Women founders, small businesses</td><td><code>editorial@yourstory.com</code> (unverified)</td></tr>
+      <tr><td><strong>SheThePeople</strong></td><td>Women's stories; open blog submissions</td><td>"Share your story" form on shethepeople.tv</td></tr>
+      <tr><td><strong>StartupTalky</strong></td><td>Startup roundups, incl. "top online gifting startups"</td><td><code>story@startuptalky.com</code></td></tr>
+      <tr><td><strong>30 Stades</strong></td><td>Small-business stories; has profiled a Jaipur gifting business</td><td>Instagram @30stades</td></tr>
+      <tr><td><strong>@poorvi.says</strong> (Jaipur writer with Vogue, Condé Nast Traveller and Mint Lounge bylines)</td><td>Homegrown labels</td><td>Instagram DM — the best unpaid Jaipur contact found</td></tr>
+      <tr><td>Podcasts: <strong>Voices for Local</strong>, <strong>SuperStree</strong> (Startup India), <strong>Top Two</strong></td><td>Homegrown and women founders</td><td>Instagram @voicesforlocal; Startup India's SuperStree page</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Paid, skip unless there's budget: LBB features, Jaipur Stuff sponsored posts, paid Jaipur city Instagram pages. Gift guides publish ahead of the season — Diwali guides in mid-October (pitch the ones in 4.5 this week), Rakhi in early June, Christmas by late November, Valentine's by mid-January.</p>
+  <p><strong>Journalist-request platforms</strong> (15 minutes a week): Featured.com (free tier), Qwoted (free tier, 2 pitches a month), SourceBottle (free, mostly Australian requests). Answer only where Vanshika is genuinely the right expert: handmade business, personal gifting, women in craft.</p>
+
+  <h3>Partners</h3>
+  <p>Every partner (café, photographer, wedding planner, florist, baker) gets a co-branded post and, where they have a website, a "recommended" mention that links to us. That is how local links are earned (4.5).</p>
+  <h3>Programs, networks and awards</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Program</th><th>Open to a sole proprietor?</th><th>Cost</th><th>What it gives</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Udyam (MSME) registration</strong></td><td>Yes</td><td class="n">Free</td><td>Micro-enterprise certificate (Aadhaar + PAN); unlocks the schemes below</td></tr>
+      <tr><td><strong>FICCI FLO Jaipur</strong></td><td>Yes (individual women)</td><td>Fee not published</td><td>Network of women founders; Amazon Saheli seller groups; India Women Trade Fair, 18–20 Dec 2026</td></tr>
+      <tr><td><strong>Amazon Saheli</strong></td><td>Yes</td><td class="n">Free</td><td>Referral fee of 12% or less in year one through a partner body such as FICCI FLO; free cataloguing — for when we list on Amazon</td></tr>
+      <tr><td><strong>GeM Womaniya</strong></td><td>Yes</td><td>₹2,000 caution money below ₹1 cr turnover (check current terms)</td><td>Sell mementos and hampers to government buyers</td></tr>
+      <tr><td><strong>Mukhyamantri Nari Shakti Udyam Protsahan Yojana</strong> (Rajasthan)</td><td>Yes (individual women)</td><td class="n">Free to apply</td><td>Loan up to ₹50 lakh with a 25% subsidy (30% for special categories) — for equipment or a studio</td></tr>
+      <tr><td><strong>PM Mudra</strong></td><td>Yes</td><td>No collateral</td><td>Loans from ₹50,000 to ₹20 lakh</td></tr>
+      <tr><td><strong>iStart Rajasthan</strong></td><td>Can register; grants follow the DPIIT definition (may need a company)</td><td class="n">Free</td><td>Ideation grant up to ₹2.4 lakh, plus ₹60,000 if women own more than half</td></tr>
+      <tr><td><strong>Startup India (DPIIT)</strong></td><td>No — needs a Pvt Ltd, LLP or registered partnership</td><td class="n">Free</td><td>Only after incorporating; same for the National Startup Awards and TiE Women</td></tr>
+      <tr><td><strong>SheThePeople Digital Women Awards 2026</strong></td><td>Yes</td><td>₹4,999 entry (₹500 off with code DWA2026 until 15 Oct)</td><td>Solopreneur and D2C categories; press and credibility. Optional</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p3-10">3.10 Protection and business foundations</h2>
+  <div class="callout red"><span class="h">The name is not clear to register yet</span>
+    <p>A copy of the Indian trademark register (QuickCompany; IP India's own search needs a login) shows "Googly Woogly" marks already owned by others:</p>
+    <div class="tw"><table>
+      <thead><tr><th>Application</th><th>Mark</th><th>Class</th><th>Owner · status</th></tr></thead>
+      <tbody>
+        <tr><td class="n">5179278</td><td>"GOOGLY WOOGLY SOMETHING SPECIAL FOR SOMEONE SPECIAL" (logo)</td><td>28 (toys, games)</td><td>A gift seller trading as Googly Woogly in Jhunjhunu, Rajasthan · registered to 2031 · <strong>highest risk</strong></td></tr>
+        <tr><td class="n">4876780</td><td>"Googly Woogly" (logo)</td><td>30 (chocolate)</td><td>Registered</td></tr>
+        <tr><td class="n">2891223 · 2891224</td><td>"Googly Woogly" (word, logo)</td><td>35 (retail services)</td><td>Owner in Haridwar · renewal was due 29 Jan 2025 — check whether it lapsed</td></tr>
+        <tr><td class="n">4146923</td><td>"Googly Woogly" (logo)</td><td>41 (education, entertainment)</td><td>Happy Foot Games LLP</td></tr>
+      </tbody>
+    </table></div>
+    <p>None belongs to Hindustan Unilever: the Pond's line ("Googly Woogly Wooksh", Pond's Cold Cream, 2009 and 2020) was an ad slogan.</p>
+  </div>
+  <h3>What to do — this month, before spending on packaging or the new logo</h3>
+  <ol>
+    <li><strong>Book a trademark attorney's clearance opinion:</strong> a logged-in IP India search across classes 16, 20, 28, 30, 35 and 41, including sound-alikes, and the status of the Class 35 marks.</li>
+    <li><strong>If the opinion allows:</strong> e-file "GOOGLYWOOGLY ART" (word) and the googly-eye logo in <strong>class 16</strong> (scrapbooks, cards, printed magazines, stationery), <strong>class 20</strong> (picture frames, decorative wood pieces including string art) and <strong>class 35</strong> (online retail of gifts, hampers and chocolates). ₹4,500 per class when Vanshika files as an individual trading as GooglyWoogly Art = <strong>₹13,500</strong>. Expect an objection in class 35. Add class 41 when workshops start; defensive classes (40, 30, 28, 26, 39) later.</li>
+    <li><strong>If the risk is real</strong> (especially from the Rajasthan class-28 owner or live class-35 marks): choose a more distinctive mark — e.g. the googly-eye logo and "GooglyWoogly Art" registered as one device — or rename now. A rename today costs a logo and some profiles; after a year of brand building it costs the brand.</li>
+  </ol>
+  <h3>Foundations</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Item</th><th>Why</th><th>When</th></tr></thead>
+    <tbody>
+      <tr><td>Udyam registration</td><td>Small-enterprise status, schemes, credibility</td><td class="d">This month</td></tr>
+      <tr><td>Bank account and UPI in the business name</td><td>The payee screen shows "GooglyWoogly Art", not a personal name — trust when paying on WhatsApp</td><td class="d">This month</td></tr>
+      <tr><td><code>hello@googlywoogly.art</code> as the public email (forwarding already exists)</td><td>Trust; needed for some brand programs (GIPHY)</td><td class="d">This month</td></tr>
+      <tr><td>Claim the handle on Instagram, YouTube, Pinterest, Threads, X, LinkedIn, Facebook, Snapchat, ShareChat/Moj</td><td>Stops squatting; consistent entity</td><td class="d">Week 1</td></tr>
+      <tr><td>Defensive domain <code>googlywoogly.in</code> (if available)</td><td>Protects the name</td><td class="d">After the trademark opinion</td></tr>
+      <tr><td>Consent records for photos, reviews and reminders; monthly backup of the content bank</td><td>DPDP Act; platform independence</td><td class="d">Ongoing</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout warn"><span class="h">GST: talk to a CA before Diwali corporate orders</span>
+    <p>Corporate buyers and every marketplace ask for a GSTIN. Inter-state sales of goods normally require GST registration regardless of turnover, with exemptions for some notified handicraft goods — so a Jaipur studio shipping across India should get a CA's view now rather than after the festive season. This is a pointer, not tax advice.</p>
+  </div>
+
+  <h2 id="p3-11">3.11 Brand health metrics</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Signal</th><th>Where</th><th>Why it matters</th></tr></thead>
+    <tbody>
+      <tr><td>Branded searches ("googlywoogly…") per month</td><td>Search Console, Google Trends (India)</td><td>The cleanest measure of whether people remember us</td></tr>
+      <tr><td>Direct and returning visits</td><td>Admin analytics</td><td>People coming back without being reminded</td></tr>
+      <tr><td>Repeat and referred orders</td><td>Admin (repeat customers, referral codes)</td><td>Word of mouth working</td></tr>
+      <tr><td>Reviews: count, average, reply rate</td><td>Site, Google, Justdial</td><td>Trust at the point of purchase</td></tr>
+      <tr><td>Reaction videos received</td><td>WhatsApp label</td><td>The Googly Moments ritual working</td></tr>
+      <tr><td>Unprompted mentions</td><td>Google Alerts for "GooglyWoogly Art" and "Vanshika Bhatia"</td><td>Others talking about us (also what AI assistants learn from)</td></tr>
+      <tr><td>Facts accuracy in AI answers</td><td>Prompt panel (5.7)</td><td>Whether the world describes us the way we describe ourselves</td></tr>
+      <tr><td>Quarterly 3-question pulse</td><td>WhatsApp poll to recent buyers: How did you find us? Would you gift us again? One word for us?</td><td>The words customers use become our copy</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+
+<!-- PART 4 -->
+<section class="newpage" id="p4">
+  <div class="part-kicker">Part 4</div>
+  <h1 class="part">Search everywhere (SEO)</h1>
+  <p class="part-intro">People look for gifts on Google, YouTube, Pinterest, Instagram, Maps and, more and more, inside AI assistants. Part 4 is the base for all of them: a clean technical foundation, a site organised the way India searches, a steady content engine, and authority earned from other sites. Part 5 adds what only AI assistants need.</p>
+
+  <h2 id="p4-1">4.1 Technical foundation</h2>
+  <p>Most of this is a one-time job for Amar. Order matters: the host fix comes first, because every other signal points at the host.</p>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Fix</th><th>Why</th><th>When</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td class="n">1</td><td><strong>One host:</strong> apex serves the site, <code>www</code> → 308 to the apex (L0)</td><td>Every canonical, sitemap URL and share card already names the apex</td><td class="d">Week 1</td></tr>
+      <tr><td class="n">2</td><td><strong>Homepage:</strong> canonical tag; Organization (name, alternate name "Googly Woogly Art", logo, 25-word description, founder, Jaipur · Rajasthan · IN, area served India, contact points for WhatsApp, phone and email, <code>sameAs</code> to every profile) and WebSite structured data</td><td>Tells Google and assistants who we are, in one place</td><td class="d">Week 1</td></tr>
+      <tr><td class="n">3</td><td><strong>Product data:</strong> <code>InStock</code> instead of <code>PreOrder</code> for made-to-order; <code>shippingDetails</code> (handling 2–5 days from each product's lead time, transit 3–6 days, rate from the free-shipping rule, India); <code>hasMerchantReturnPolicy</code> (7 days for ready-made; "returns not permitted" for personalised); ratings only from real reviews; <code>og:type</code> product</td><td>Correct rich results; Merchant Center later rejects products whose availability doesn't match</td><td class="d">Week 2</td></tr>
+      <tr><td class="n">4</td><td><strong>Crawler policy:</strong> explicit <code>robots.txt</code> groups (5.3); confirm the Vercel AI-bot ruleset stays off; Search Console "Search generative AI" on Include</td><td>Visible in every AI assistant</td><td class="d">Week 2</td></tr>
+      <tr><td class="n">5</td><td><strong>Bing Webmaster Tools + IndexNow</strong>: key file, ping on every product, page and guide publish or update, an admin "ping all" button</td><td>Bing feeds Copilot and many assistants; Bing has no pages from us today</td><td class="d">Week 2</td></tr>
+      <tr><td class="n">6</td><td><strong>Sitemap:</strong> remove duplicates and empty pages; real "last modified" dates for static pages; image entries; new page types as they launch</td><td>Crawl budget goes to real pages</td><td class="d">Week 3</td></tr>
+      <tr><td class="n">7</td><td><strong>Share images:</strong> a real 1200×630 default; categories and collections use their own image; guides get generated cards</td><td>WhatsApp previews are our most-seen ad</td><td class="d">Week 3</td></tr>
+      <tr><td class="n">8</td><td><strong>Titles and descriptions:</strong> brand appended once; descriptions written, not truncated copy</td><td>Click-through</td><td class="d">Week 1</td></tr>
+      <tr><td class="n">9</td><td><strong>Founder and trust pages:</strong> <code>/about/vanshika-bhatia</code> with Person data; AboutPage and ContactPage types; facts block; <code>/press</code>; <code>/reviews</code>; <code>/delivery</code> (city delivery times)</td><td>Experience and trust, for people, Google and assistants</td><td class="d">Nov</td></tr>
+      <tr><td class="n">10</td><td><strong>FAQ to ~25 questions</strong> with FAQ data; FAQ blocks on gift pages</td><td>Answers to the questions people actually ask</td><td class="d">Nov</td></tr>
+      <tr><td class="n">11</td><td><strong>Images:</strong> slug-based file names on upload; descriptive alt text; <code>max-image-preview:large</code></td><td>Google Images, Lens, Discover</td><td class="d">Q1 2027</td></tr>
+      <tr><td class="n">12</td><td><strong>Video:</strong> product videos marked up as VideoObject; video sitemap entries</td><td>Video results and AI answers that cite video</td><td class="d">Q1 2027</td></tr>
+      <tr><td class="n">13</td><td><strong>Internal-link module:</strong> "Gift ideas for…" on product pages; related guides; gift-page siblings</td><td>Topical authority; no orphan pages</td><td class="d">Dec</td></tr>
+      <tr><td class="n">14</td><td><strong>Regression tests:</strong> unit tests that check the structured-data shapes on every build</td><td>SEO doesn't silently break</td><td class="d">Q1 2027</td></tr>
+      <tr><td class="n">15</td><td><strong>Hosting compliance:</strong> Vercel Pro (or a host whose free tier allows commercial use) if the project is on Hobby</td><td>A suspended site loses its rankings</td><td class="d">Before Diwali</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><span class="h">Search Console, weekly</span>
+    <p><em>Pages</em> (why URLs aren't indexed) · <em>Performance</em> (queries, pages, click-through; filter queries containing "googly" for brand demand) · <em>Generative AI</em> reports (impressions in AI features) · <em>Core Web Vitals</em> · <em>Links</em> (who links to us) · <em>platform properties</em> (Instagram posts in Google Search). Bing Webmaster Tools: <em>Site Explorer</em>, <em>AI Performance</em>, <em>Backlinks</em>.</p>
+  </div>
+</section>
+
+
+<section id="p4b">
+  <h2 id="p4-2">4.2 Site architecture and topical map</h2>
+  <p>Google and AI assistants trust sites that cover a topic completely ("topical authority"). Google's AI Mode also splits one question into many related searches, so a site that answers the whole cluster gets cited more often. Our topic is <strong>personal, handmade gifting in India</strong>, mapped to how people search: by person, occasion, budget and product.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Cluster</th><th>URL pattern</th><th>Examples</th><th class="n">Dec 26</th><th class="n">Jun 27</th><th class="n">Dec 27</th><th class="n">Sep 28</th></tr></thead>
+    <tbody>
+      <tr><td>Products</td><td><code>/products/{slug}</code></td><td>12 today; ₹399–499 line, editions, kits, Jaipur-in-a-frame</td><td class="n">15</td><td class="n">25</td><td class="n">40</td><td class="n">60</td></tr>
+      <tr><td>Categories</td><td><code>/category/{slug}</code></td><td>Personalised keepsakes, string art, bouquets, frames, hampers</td><td class="n">6</td><td class="n">8</td><td class="n">10</td><td class="n">10</td></tr>
+      <tr><td>Gifts by person</td><td><code>/gifts/for-{person}</code></td><td>papa, mummy, parents, husband, wife, boyfriend, girlfriend, best-friend, brother, sister, kids, teacher, colleague, boss, couple, grandparents</td><td class="n">4</td><td class="n">12</td><td class="n">16</td><td class="n">16</td></tr>
+      <tr><td>Gifts by occasion</td><td><code>/gifts/{occasion}</code></td><td>birthday, anniversary, valentines-week, rakhi, bhai-dooj, karwa-chauth, teej, diwali, christmas, new-year, holi, womens-day, mothers-day, fathers-day, friendship-day, daughters-day, teachers-day, farewell, retirement, first-salary, housewarming, baby-shower, wedding, long-distance, sorry, congratulations</td><td class="n">4</td><td class="n">16</td><td class="n">24</td><td class="n">26</td></tr>
+      <tr><td>Gifts by budget</td><td><code>/gifts/under-{n}</code></td><td>300, 500, 1000, 2000</td><td class="n">2</td><td class="n">4</td><td class="n">4</td><td class="n">4</td></tr>
+      <tr><td>Corporate and wedding</td><td><code>/corporate-gifting/…</code>, <code>/wedding-return-gifts</code></td><td>diwali, onboarding-kits, client-gifts, under-500, womens-day, team-workshops</td><td class="n">2</td><td class="n">6</td><td class="n">8</td><td class="n">8</td></tr>
+      <tr><td>Guides</td><td><code>/guides/{slug}</code></td><td>writing help, ideas, comparisons, explainers, maker stories (40 titles in 4.4)</td><td class="n">3</td><td class="n">30</td><td class="n">65</td><td class="n">100</td></tr>
+      <tr><td>Jaipur</td><td><code>/jaipur…</code></td><td>hub, same-day delivery, return gifts, workshops</td><td class="n">1</td><td class="n">3</td><td class="n">4</td><td class="n">4</td></tr>
+      <tr><td>Brand and trust</td><td>—</td><td><code>/about</code>, <code>/about/vanshika-bhatia</code>, <code>/press</code>, <code>/reviews</code>, <code>/reactions</code>, <code>/delivery</code>, <code>/how-it-works</code>, <code>/faq</code></td><td class="n">4</td><td class="n">8</td><td class="n">8</td><td class="n">8</td></tr>
+      <tr><td>Tools</td><td><code>/calendar</code>, <code>/tools/…</code></td><td>Indian gifting calendar, gift finder quiz, Valentine's week planner</td><td class="n">1</td><td class="n">2</td><td class="n">3</td><td class="n">3</td></tr>
+      <tr><td>Original research</td><td><code>/reports/{slug}</code></td><td>India Gifting Report (annual)</td><td class="n">0</td><td class="n">0</td><td class="n">1</td><td class="n">2</td></tr>
+      <tr><td>Hindi pilot</td><td><code>/hi/…</code></td><td>top 10 pages, written by a person</td><td class="n">0</td><td class="n">0</td><td class="n">10</td><td class="n">20</td></tr>
+      <tr><td>NRI senders</td><td><code>/send-gifts-to-india</code>, <code>/send-rakhi-to-india</code></td><td>after international card payment (G-1)</td><td class="n">0</td><td class="n">0</td><td class="n">2</td><td class="n">4</td></tr>
+      <tr class="hl"><td colspan="3"><strong>Total indexable pages</strong></td><td class="n">42</td><td class="n">114</td><td class="n">195</td><td class="n">265</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Linking rules</h3>
+  <ul>
+    <li>Every product links to the 3–5 gift pages it belongs to (from its occasion and recipient tags) and to 1–2 guides.</li>
+    <li>Every gift page links to its products, 3 guides and its sibling pages (for-papa ↔ fathers-day ↔ first-salary).</li>
+    <li>Every guide links to 2–4 products and one gift page in the first third of the page.</li>
+    <li>Header and footer carry "Gifts by person · occasion · budget". No page exists only in the sitemap.</li>
+    <li><strong>Combination pages</strong> (e.g. <code>/gifts/birthday/for-papa</code>) only when there is real search demand, at least four fitting products and copy written for that page. Otherwise the parent page covers it — mass-produced near-duplicates are what Google's spam policies call doorway pages.</li>
+  </ul>
+
+  <h2 id="p4-3">4.3 Page templates</h2>
+  <div class="grid2">
+    <div class="card"><div class="ct">Gift page (person, occasion, budget)</div>
+      <ol>
+        <li>H1: "Handmade {occasion} gifts for {person}, made in Jaipur"</li>
+        <li>Answer first, 2–3 sentences: price range, lead time, order-by date</li>
+        <li>"Top picks" table: product · best for · price · made in · order by</li>
+        <li>Product grid</li>
+        <li>"How to choose": 3 tips from Vanshika</li>
+        <li>"What to write": a short snippet + link to the message guide</li>
+        <li>Reviews of these products</li>
+        <li>5 FAQs written as people ask them</li>
+        <li>Related gift pages · "Updated {date}"</li>
+      </ol></div>
+    <div class="card"><div class="ct">Guide</div>
+      <ol>
+        <li>Title = the question people ask</li>
+        <li>A 40–60 word answer box at the top</li>
+        <li>Contents list for anything over 800 words</li>
+        <li>Original photos — ours, never stock</li>
+        <li>Numbered steps or lists; a table where things are compared</li>
+        <li>2–4 product embeds where they genuinely fit</li>
+        <li>FAQs</li>
+        <li>Author box: Vanshika, photo, link to her page</li>
+        <li>"Updated {date}"; a source for every statistic</li>
+      </ol></div>
+  </div>
+  <p><strong>Category pages:</strong> a 150–300 word buying guide and 3 FAQs below the grid. <strong>Product pages:</strong> the template in 2.12, plus reviews, "gift ideas for…" links and the product video marked up as a video.</p>
+
+  <h2 id="p4-4">4.4 The content engine</h2>
+  <div class="tw"><table class="kv">
+    <tbody>
+      <tr><td>Cadence</td><td>2 new pages a week from November 2026 (1 guide + 1 gift page), 4 refreshes a month. Seasonal pages are refreshed 6 weeks before the occasion every year: same URL, no year in the address, year in the title.</td></tr>
+      <tr><td>Workflow</td><td><strong>1</strong> Pick the search (Search Console queries, Google autocomplete, "People also ask", YouTube and Pinterest suggestions, Google Trends India) → <strong>2</strong> brief: intent, questions, products to feature <span class="tag a">A</span> → <strong>3</strong> draft (AI-assisted is fine) <span class="tag a">A</span> → <strong>4</strong> experience pass: real photos, a real customer example, prices, one maker's tip, corrections <span class="tag v">V</span> → <strong>5</strong> publish with structured data and links → <strong>6</strong> IndexNow ping + Search Console inspect → <strong>7</strong> distribute: 3 pins, a Reel or Story, WhatsApp Status, Gift Club.</td></tr>
+      <tr><td>Quality bar</td><td>Would a gift-buyer bookmark it? Does it contain at least one photo or fact only we could provide? Is the answer in the first three lines? Are the prices and dates right?</td></tr>
+      <tr><td>AI drafting rules</td><td>Fine for structure and first drafts. Every published page carries first-hand experience; nothing goes live unreviewed; never generate hundreds of near-identical pages. Google's spam policies target scaled, unhelpful content however it was made.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>The first 40 guides</h3>
+  <div class="grid2">
+    <div class="card"><div class="ct">Writing help (high volume, often quoted by AI)</div><ol>
+      <li>What to write in a scrapbook for your boyfriend: 60 lines</li>
+      <li>Birthday messages for Papa in Hindi and English</li>
+      <li>Anniversary wishes for parents (25th and 50th)</li>
+      <li>Rakhi messages for a brother who lives far away</li>
+      <li>Bhai Dooj messages for a sister</li>
+      <li>100 chocolate pun messages for a letter board</li>
+      <li>Farewell messages for a colleague, funny and emotional</li>
+      <li>Teachers' Day messages from students</li>
+      <li>Sorry messages that actually work</li>
+      <li>Long-distance love letter prompts</li>
+      <li>A first-salary note for your parents</li>
+      <li>Karwa Chauth messages for wife and husband</li>
+    </ol></div>
+    <div class="card"><div class="ct">Gift ideas</div><ol start="13">
+      <li>Gift for Papa from your first salary: 12 ideas he'll keep</li>
+      <li>Handmade gifts for boyfriend under ₹1,000</li>
+      <li>Handmade gifts for girlfriend under ₹500</li>
+      <li>Gifts for a best friend that aren't a mug</li>
+      <li>Rakhi gifts for brother under ₹500</li>
+      <li>Karwa Chauth gift ideas for wife</li>
+      <li>Wedding return gifts under ₹200 guests keep</li>
+      <li>Secret Santa gifts under ₹500 that ship in 24 h</li>
+      <li>Valentine's week: one gift a day under ₹2,000</li>
+      <li>Corporate Diwali gifts under ₹500 per employee</li>
+      <li>Employee welcome kit ideas, with costs</li>
+      <li>Farewell gift ideas for a colleague</li>
+      <li>Teachers' Day gifts from students under ₹300</li>
+      <li>Last-minute gifts that ship in 24 h from Jaipur</li>
+    </ol></div>
+    <div class="card"><div class="ct">Comparisons and explainers</div><ol start="27">
+      <li>Scrapbook vs explosion box vs magazine: which gift when</li>
+      <li>Handmade vs personalised vs customised gifts</li>
+      <li>Is a money cake legal? RBI's clean-note rules explained</li>
+      <li>Shagun amounts and why they end in 1</li>
+      <li>How much to spend on a gift in India, by relationship</li>
+      <li>What string art is and how long it lasts</li>
+      <li>How to choose (and rescue) photos for a scrapbook</li>
+      <li>Kinder Joy, teddy or penguin: which bouquet for whom</li>
+    </ol></div>
+    <div class="card"><div class="ct">Maker and culture</div><ol start="35">
+      <li>How a string-art portrait is made: 300 nails, 9 hours</li>
+      <li>Inside a Jaipur gift studio: one order from DM to delivery</li>
+      <li>Caring for frames, string art and scrapbooks</li>
+      <li>Jaipur's craft traditions in modern gifts</li>
+      <li>Handmade Jaipur souvenirs that aren't touristy</li>
+      <li>Indian gifting calendar 2027: every date and cut-off</li>
+    </ol></div>
+  </div>
+  <p><strong>Refresh calendar:</strong> Valentine's pages by 1 Dec · Mother's Day by 1 Apr · Father's Day by 10 May · Rakhi by 1 Jul · Diwali and corporate by 1 Sep · Christmas and New Year by 1 Nov.</p>
+</section>
+
+
+<section id="p4c">
+  <h2 id="p4-5">4.5 Authority: links, mentions, citations</h2>
+  <p>Google ranks pages higher when relevant sites link to them. AI assistants recommend brands that relevant sites <em>mention</em> (5.5). So every outreach asks for both: a mention that puts "GooglyWoogly Art" next to the category words (handmade, personalised gifts, Jaipur), and a link where it's natural.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Tier</th><th>What</th><th>Examples</th><th>When</th></tr></thead>
+    <tbody>
+      <tr><td><strong>1 · Profiles and directories</strong></td><td>Consistent listings ("citations") with the same name, phone, website, description and logo</td><td>Google, Bing, Apple Maps, Justdial, IndiaMART, wedding portals, Crunchbase, LinkedIn, YouTube, Pinterest (full list in 4.6)</td><td class="d">Oct–Nov 2026</td></tr>
+      <tr><td><strong>2 · Local and niche</strong></td><td>Partners, event listings, roundups and gift lists that already rank</td><td>Café and planner partners, workshop listings, "best gift shops in Jaipur" and "personalised gift websites" lists</td><td class="d">Nov 2026 →</td></tr>
+      <tr><td><strong>3 · Press and data</strong></td><td>Stories, gift guides, the India Gifting Report, podcasts, awards, creator collabs</td><td>3.9 calendar and target list</td><td class="d">Jan 2027 →</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Who ranks today, and where the openings are</h3>
+  <p class="small">From a US-based search index on 11 Oct 2026. Google India will also show a Maps pack, Justdial and Instagram results, so treat this as a direction, not exact positions.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Searches</th><th>Who ranks</th><th>Opening for us</th></tr></thead>
+    <tbody>
+      <tr><td>gift shop · customised gifts · return gifts · corporate gifts — Jaipur</td><td>IndiaMART and WeddingWire listings (IndiaMART alone took 17 of 96 positions), Jaipur directories (ThreeBestRated, Yappe), a few local sellers</td><td>Be listed where the results are: IndiaMART, WeddingWire, WedMeGood, Justdial (4.6)</td></tr>
+      <tr><td>same-day gift delivery Jaipur</td><td>National flower-and-cake sites (CherishX, Winni, OyeGifts, MyFlowerTree, GiftaLove)</td><td>Hard for pages; our edge is <em>handmade</em> same-day — <code>/jaipur</code> page + Maps</td></tr>
+      <tr><td>personalised gifts online India · best personalised gift websites</td><td>Etsy, FlowerAura, IGP, coupon-site listicles (CouponzGuru, CashKaro)</td><td>Hard for pages; pitch the listicles</td></tr>
+      <tr><td>handmade gift brands India</td><td>The Better India roundup, iTokri, Gaatha, IndiaHandmade</td><td>Pitch The Better India</td></tr>
+      <tr class="hl"><td>handmade scrapbook · string art gift · personalised magazine gift</td><td>IndiaMART sellers, Etsy, small gift sites, one LBB article — <strong>no dominant brand</strong></td><td><strong>Easiest to win</strong>: our product pages and guides go here first</td></tr>
+      <tr><td>chocolate bouquet Jaipur</td><td>IndiaMART, Zomato listings, OyeGifts</td><td>Product page + Jaipur same-day</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Roundups to pitch (live on 11 Oct 2026)</h3>
+  <div class="tw"><table>
+    <thead><tr><th class="n">#</th><th>Page</th><th>Publisher · date</th><th>Route</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td class="n">1</td><td><a href="https://so.city/delhi/article/7-insta-stores-where-you-can-get-customised-gifts-for-your-loved-ones-under-just-rs-1000">7 Insta stores for customised gifts under ₹1,000</a> — lists Instagram scrapbook and hamper sellers; best match</td><td>So Delhi · refreshed 16 Jul 2026</td><td>so.city contact form; X @sodelhi</td></tr>
+      <tr><td class="n">2</td><td><a href="https://homegrown.co.in/homegrown-supply/150-homegrown-indian-brands-the-ultimate-gifting-guide">150+ homegrown Indian brands: the ultimate gifting guide</a></td><td>Homegrown · updated in place</td><td><code>editor@homegrown.co.in</code></td></tr>
+      <tr><td class="n">3</td><td><a href="https://homegrown.co.in/homegrown-supply/bring-in-the-festive-season-with-our-one-stop-homegrown-christmas-gifting-guide">Homegrown Christmas gifting guide</a></td><td>Homegrown · Dec 2023</td><td><code>editor@homegrown.co.in</code></td></tr>
+      <tr><td class="n">4</td><td><a href="https://elle.in/life-culture/elle-edit-the-coolest-homegrown-brands-to-have-on-your-radar-right-now-12115324">The coolest homegrown brands right now</a></td><td>ELLE India · 29 Jun 2026</td><td><code>editor@ogaan.co.in</code></td></tr>
+      <tr><td class="n">5</td><td><a href="https://www.harpersbazaar.in/culture/story/the-ultimate-homegrown-diwali-gifting-guide-1289958-2025-10-13">The ultimate homegrown Diwali gifting guide</a> (luxury-leaning)</td><td>Harper's Bazaar India · Oct 2025</td><td>India Today group contact page (unverified)</td></tr>
+      <tr><td class="n">6</td><td><a href="https://thebetterindia.com/333900/diwali-christmas-gifting-ideas-brands-support-indian-artisans-handicraft">Gifting brands that support Indian artisans</a></td><td>The Better India · Nov 2023</td><td><code>contact@thebetterindia.com</code></td></tr>
+      <tr><td class="n">7</td><td><a href="https://startuptalky.com/top-online-gifting-startups-india/">Top online gifting startups in India</a></td><td>StartupTalky · 15 Oct 2025</td><td><code>story@startuptalky.com</code> or "Get Featured" form</td></tr>
+      <tr><td class="n">8</td><td><a href="https://currentmoodmag.com/2023/05/5-unique-personalised-stationery-and-gifting-brands/">5 unique personalised stationery and gifting brands</a></td><td>currentMood · May 2023</td><td><code>info@currentmoodmag.com</code></td></tr>
+      <tr><td class="n">9</td><td><a href="https://lbb.in/hyderabad/customised-bespoke-gifting-brands/">Customised and bespoke gifting brands</a></td><td>LBB</td><td>Paid features</td></tr>
+      <tr><td class="n">10</td><td><a href="https://threebestrated.in/gift-shops-in-jaipur-rj">Best gift shops in Jaipur</a></td><td>ThreeBestRated</td><td>Submit once we have a listed address, website and 3 reviews</td></tr>
+      <tr><td class="n">11</td><td><a href="https://www.jaipurstuff.com/12-best-home-decor-stores-in-jaipur-for-pinterest-worthy-finds/">12 best home décor stores in Jaipur</a> (fits string art and frames)</td><td>Jaipur Stuff · Nov 2024</td><td>Contact form; sponsored posts are paid</td></tr>
+      <tr><td class="n">12</td><td><a href="https://www.jaipurstuff.com/where-to-buy-the-perfect-rakhi-in-jaipur-this-raksha-bandhan-2025/">Where to buy the perfect Rakhi in Jaipur</a> (names no makers yet)</td><td>Jaipur Stuff · Jul 2025</td><td>Contact form</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Timing:</strong> Diwali guides publish mid-October — pitch #2, #5 and #7 <strong>this week</strong>, and from late August for 2027.</p>
+  <h3>Monthly rhythm and targets</h3>
+  <p><strong>Every month:</strong> 10 roundup/listicle pitches · 5 partner asks · 2 press pitches · 4 journalist-request answers · 2 creator collabs · 1 linkable asset improved. <strong>Referring domains:</strong> 25 by Dec 2026 → 60 by Jun 2027 → 120 by Dec 2027 → 200 by Sep 2028. Track every target in one sheet: site, page, contact, date pitched, status, result (mention / link), and whether the site is new.</p>
+  <div class="script"><span class="k">Roundup pitch (email or contact form)</span>Hi {name}, I read your "{article title}" — {one specific thing you liked}. I'm Vanshika, and I run GooglyWoogly Art, a small Jaipur studio that hand-makes personalised gifts: scrapbooks, string art, chocolate letter boards and magazine covers, delivered across India from ₹400. If you update the list, I'd love to be considered — happy to send a sample for you to see first. Photos and details: googlywoogly.art/press. Thank you!</div>
+  <h3>Assets that earn links on their own</h3>
+  <ul>
+    <li><strong>The Indian gifting calendar</strong> (<code>/calendar</code>): every festival date and order cut-off, updated yearly. Bloggers, HR teams and journalists link to it.</li>
+    <li><strong>100 chocolate pun messages</strong> and <strong>scrapbook letter prompts</strong> (free download): the most-shared kind of gift content.</li>
+    <li><strong>The Valentine's week planner</strong> and <strong>gift-finder quiz</strong>.</li>
+    <li><strong>The India Gifting Report</strong>: a few charts from Instagram polls and anonymised order data ("the most-gifted relationship in India", "what people write in letters"). Statistics are what journalists and AI assistants cite.</li>
+  </ul>
+  <div class="callout red"><span class="h">Never</span>
+    <p>Buy links · use link networks or link swaps at scale · pay for placements in big sites' coupon or partner sections · post sponsored content without <code>rel="sponsored"</code> · spam blog comments or forums. Google treats all of it as link spam or site reputation abuse, and a penalty undoes years of work.</p>
+  </div>
+
+  <h2 id="p4-6">4.6 Local SEO in Jaipur</h2>
+  <ul>
+    <li><strong>Google Business Profile</strong> only as a <em>service-area business</em>, and only if Jaipur hand delivery or studio pickup is real (G-4). Google excludes online-only businesses. Category "Gift shop", service area Jaipur, real hours, products, weekly photos and posts, every review answered.</li>
+    <li><strong>The same facts everywhere:</strong> name "GooglyWoogly Art", phone +91 63678 51899, website <code>https://googlywoogly.art</code>, city Jaipur, the 25- or 60-word boilerplate, the same logo.</li>
+    <li><strong>Local pages:</strong> <code>/jaipur</code> (same-day delivery areas and cut-off, pickup, workshops, local reviews), <code>/jaipur/same-day-gift-delivery</code>, <code>/jaipur/return-gifts</code>, <code>/jaipur/workshops</code>. No fake neighbourhood pages for areas we don't serve differently.</li>
+    <li><strong>Local links:</strong> partner cafés, college fest sponsor pages, workshop listings, Jaipur press in Hindi and English, Jaipur bloggers and city Instagram pages.</li>
+  </ul>
+  <h3>Listings to create (free tiers)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Platform</th><th>Cost</th><th>Why</th><th>Note</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Google Business Profile</strong></td><td class="n">Free</td><td>Maps, local pack, local AI answers</td><td>Service-area only, only if G-4 is real</td></tr>
+      <tr><td><strong>Apple Business</strong> (replaced Business Connect)</td><td class="n">Free</td><td>Apple Maps, Siri</td><td>Available in India</td></tr>
+      <tr><td><strong>Bing Places</strong></td><td class="n">Free</td><td>Bing, Copilot</td><td>Imports the Google profile. Outside the US there's no service-area option: show or hide the address</td></tr>
+      <tr><td><strong>Mappls</strong> (MapmyIndia)</td><td class="n">Free</td><td>Indian maps and apps</td><td>A home pin is allowed</td></tr>
+      <tr><td><strong>Justdial</strong></td><td class="n">Free</td><td>Ranks for Jaipur gift searches in India; reviews</td><td>Premium ≈ ₹15–35k a year (third-party estimate) — not needed</td></tr>
+      <tr><td><strong>IndiaMART</strong></td><td class="n">Free</td><td>Bulk, corporate and return-gift leads; dominates Jaipur B2B searches</td><td>Paid plans ₹35–85k a year — free tier first</td></tr>
+      <tr><td><strong>WedMeGood</strong></td><td class="n">Free</td><td>Jaipur "Wedding Favors" category</td><td>Via the business app; check for an unclaimed profile</td></tr>
+      <tr><td><strong>WeddingWire India</strong></td><td>Free tier unclear</td><td>Its Jaipur wedding-gifts page lists ~60 vendors and ranks</td><td>—</td></tr>
+      <tr><td><strong>ShaadiSaga / WeddingBazaar</strong></td><td class="n">Free</td><td>"Gifts" category</td><td>Matrimony.com apps</td></tr>
+      <tr><td><strong>Crunchbase</strong></td><td class="n">Free</td><td>Helps AI tools identify the company</td><td>—</td></tr>
+      <tr><td><strong>District</strong> (Zomato), <strong>AllEvents</strong>, Townscript</td><td>Free for small/free events</td><td>Workshop listings in Jaipur</td><td>AllEvents: free for up to 5 active events</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Skip: TradeIndia (from ₹74,999), Sulekha (no gifting category), Magicpin (physical stores), Meetup (paid), SortMyScene (nightlife).</p>
+</section>
+
+
+<section id="p4d">
+  <h2 id="p4-7">4.7 Images, video and platform search</h2>
+  <p>Gift buyers search with their eyes. "Search everywhere" means being findable wherever someone looks for a gift idea, not only in Google's blue links.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Surface</th><th>What to do</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Google Images and Lens</strong></td><td>Our own photos only. Descriptive file names (upload with a slug-based name, e.g. <code>string-art-papa-1.jpg</code>) <span class="tag a">A</span> · alt text that describes the object ("hand-nailed string art spelling Papa on black wood") · image entries in the sitemap · large images (≥1200 px) with <code>max-image-preview:large</code>.</td></tr>
+      <tr><td><strong>Google Discover</strong></td><td>A bonus, not a plan: it surfaces sites that publish regularly with large, original images and clear authorship. The guides and large-image setting make us eligible.</td></tr>
+      <tr><td><strong>YouTube</strong></td><td>Every Reel as a Short with a search title · one long process video a month · chapters, corrected captions, playlists by occasion · description links to the product and guide · videos embedded on product and guide pages, marked up as video.</td></tr>
+      <tr><td><strong>Pinterest</strong></td><td>2.9 cadence · Rich Pins from our product data · catalog feed when the account qualifies · video pins from Reels · Pinterest Trends (India) to time seeding.</td></tr>
+      <tr><td><strong>Instagram search</strong></td><td>The name field is searchable: "GooglyWoogly Art · Handmade Gifts Jaipur" · captions written like mini product descriptions (product, person, occasion, city) · alt text on posts · Google also indexes public posts from professional accounts, so captions double as search snippets.</td></tr>
+      <tr><td><strong>Maps</strong></td><td>Google Business Profile (only if eligible, 4.6), Apple Business Connect, Bing Places, Mappls — identical name, category, phone, hours and photos.</td></tr>
+      <tr><td><strong>WhatsApp catalog</strong></td><td>Clear titles, prices and links, so the catalog works as a mini-store inside the chat.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p4-8">4.8 Hindi, Hinglish and NRI demand</h2>
+  <div class="grid3">
+    <div class="card"><div class="ct">Hinglish (now)</div><p>Most Hinglish searches are typed in English letters ("papa ke liye gift", "bhai ke liye rakhi gift"). Cover them inside English pages: in headings, FAQs and captions. No separate site needed.</p></div>
+    <div class="card"><div class="ct">Hindi pilot (2027 H2)</div><p>Ten high-demand pages in Devanagari under <code>/hi/</code> with <code>hreflang</code>, written or edited by a person, never raw machine translation — e.g. <span class="hindi">"पापा के लिए हैंडमेड गिफ़्ट"</span>. Expand only if Search Console shows clicks.</p></div>
+    <div class="card"><div class="ct">NRI senders (after G-1)</div><p>"Send rakhi to India", "send gifts to India from USA" — buyer abroad, recipient in India. Needs international card payment. Pages: <code>/send-gifts-to-india</code>, <code>/send-rakhi-to-india</code>. Etsy suits the opposite case (shipping abroad).</p></div>
+  </div>
+</section>
+
+
+<!-- PART 5 -->
+<section class="newpage" id="p5">
+  <div class="part-kicker">Part 5</div>
+  <h1 class="part">Being the answer in AI assistants</h1>
+  <p class="part-intro">When someone asks ChatGPT, Gemini or Meta AI "what's a good handmade gift for my dad under ₹2,000?", the assistant names three to five options. Being one of them comes from the same work as Parts 3 and 4, plus a few things only machines need. Google's own May 2026 guide says it plainly: optimising for AI search is optimising for search.</p>
+
+  <h2 id="p5-1">5.1 Why this matters in India now</h2>
+  <ul>
+    <li><strong>AI answers sit on top of search.</strong> Google reports 2.5 billion monthly users for AI Overviews and more than 1 billion for AI Mode (June 2026). In India, AI Mode has been open in English since July 2025, in Hindi since September 2025 and in seven more Indian languages since October 2025. Its shopping upgrade reached India on 7 April 2026.</li>
+    <li><strong>The assistants became free and mainstream here.</strong> ChatGPT Go was made free for 12 months for Indian sign-ups from 4 Nov 2025; Jio users got Google AI Pro free for 18 months; Airtel users got Perplexity Pro free for a year (closed to new users in Jan 2026). Meta AI sits inside WhatsApp and Instagram, the two apps our customers already live in.</li>
+    <li><strong>Gift ideas are a top use.</strong> In a Spring 2026 US survey (Optimove, 648 higher-income adults), 72% said they regularly or occasionally consult ChatGPT, Claude or Gemini for shopping ideas and gift recommendations. We found no India-specific study.</li>
+    <li><strong>Being named matters more than ranking.</strong> Seer Interactive measured organic click-through falling 61% on searches that show an AI Overview — while brands cited inside the overview earned 35% higher organic click-through (correlation, Nov 2025).</li>
+  </ul>
+
+  <h2 id="p5-2">5.2 How each assistant finds its sources</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Assistant</th><th>Where its answers come from</th><th>What that means for us</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Google AI Overviews, AI Mode</strong></td><td>Google's search index (Googlebot) and its core ranking systems. Eligibility = indexed and allowed to show a snippet; no special markup required. AI Mode fans one question out into many related searches. Merchant Center and Business Profile data can appear in answers.</td><td>Search Console health, full topical coverage (4.2), Merchant Center after G-1. Keep Search Console → Settings → <em>Search generative AI</em> on "Include" (the default).</td></tr>
+      <tr><td><strong>Gemini app</strong></td><td>Grounded in Google Search. The <code>Google-Extended</code> robots token controls use for Gemini training <em>and grounding</em>; it doesn't affect Search.</td><td><strong>Never block Google-Extended</strong> — blocking it removes us from Gemini's grounded answers.</td></tr>
+      <tr><td><strong>ChatGPT search</strong></td><td>OpenAI's own index plus third-party search results (Bing has been named as a provider). Sites that block <code>OAI-SearchBot</code> are not shown in ChatGPT search answers. <code>ChatGPT-User</code> makes live fetches.</td><td>Allow OAI-SearchBot; be healthy in Bing.</td></tr>
+      <tr><td><strong>Microsoft Copilot</strong></td><td>Bing. Microsoft says Bing's grounding "powers nearly every major AI assistant in the market".</td><td>Bing Webmaster Tools + IndexNow. Its <em>AI Performance</em> report (preview since Feb 2026) shows when Copilot cites us and for which queries.</td></tr>
+      <tr><td><strong>Perplexity</strong></td><td>Its own index (PerplexityBot); live fetches by Perplexity-User. Reddit is 46.7% of its top-10 cited sources (Profound, Aug 2025).</td><td>Allow its crawlers; be present on Reddit, YouTube and gift lists (5.5).</td></tr>
+      <tr><td><strong>Meta AI</strong> (WhatsApp, Instagram)</td><td>Began on a Bing search partnership (2023); now also crawls with <code>Meta-WebIndexer</code>, which Meta says "helps us cite and link to your content".</td><td>Allow Meta-WebIndexer; be in Bing.</td></tr>
+      <tr><td><strong>Claude</strong></td><td>Web search through Brave Search (since March 2025); its own <code>Claude-SearchBot</code> index; live fetches by <code>Claude-User</code>.</td><td>Allow Anthropic's crawlers. Brave has no webmaster console, so it finds us through links and visits.</td></tr>
+      <tr><td><strong>Siri, Spotlight</strong></td><td>Applebot's index answers world-knowledge questions with source links.</td><td>Allow Applebot; Apple Business Connect for Maps.</td></tr>
+      <tr><td><strong>DuckDuckGo Assist</strong></td><td>DuckAssistBot (live fetches) and Bing results.</td><td>Covered by Bing.</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Two indexes do most of the work: Google's and Bing's.</strong> Health in both, plus mentions on the sites assistants cite, covers nearly every assistant. One IndexNow ping reaches Bing, Yandex, Seznam, Naver, Yep, the Internet Archive and Amazon at once (Google isn't a member).</p>
+
+  <h2 id="p5-3">5.3 AI-readiness checklist</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Item</th><th>Today</th><th>Owner</th></tr></thead>
+    <tbody>
+      <tr><td>One canonical host (L0)</td><td><span class="tag no">BROKEN</span></td><td><span class="tag a">A</span></td></tr>
+      <tr><td>Crawlers can read full server-rendered pages (17 tested); Vercel's AI-bot ruleset is off by default — never set it to Deny, it would also block the search bots</td><td><span class="tag ok">OK</span></td><td>—</td></tr>
+      <tr><td>Explicit <code>robots.txt</code> policy (below); admin, cart, checkout blocked for everyone</td><td><span class="tag warn">IMPLICIT</span></td><td><span class="tag a">A</span></td></tr>
+      <tr><td>Search Console "Search generative AI" setting on Include</td><td><span class="tag warn">CHECK</span></td><td><span class="tag a">A</span></td></tr>
+      <tr><td>Organization + WebSite on the homepage; Person for Vanshika; Product data with correct availability, shipping, returns, real ratings</td><td><span class="tag no">MISSING</span></td><td><span class="tag a">A</span></td></tr>
+      <tr><td>A facts block on About: founded, founder, city, what we make, price range, lead times, delivery coverage, payment, contact</td><td><span class="tag no">MISSING</span></td><td><span class="tag v">V</span> <span class="tag a">A</span></td></tr>
+      <tr><td><code>/press</code> with boilerplates, fact sheet, photos, coverage</td><td><span class="tag no">MISSING</span></td><td><span class="tag v">V</span> <span class="tag a">A</span></td></tr>
+      <tr><td>FAQ grown from 6 to ~25 questions, phrased the way people ask</td><td><span class="tag no">THIN</span></td><td><span class="tag v">V</span></td></tr>
+      <tr><td>Bing Webmaster Tools + IndexNow ping on every publish</td><td><span class="tag no">MISSING</span></td><td><span class="tag a">A</span></td></tr>
+      <tr><td>Reviews on crawlable pages (site, Google, directories)</td><td><span class="tag no">MISSING</span></td><td><span class="tag v">V</span> <span class="tag a">A</span></td></tr>
+      <tr><td>Visible "Updated" dates and <code>dateModified</code> on guides</td><td><span class="tag no">MISSING</span></td><td><span class="tag a">A</span></td></tr>
+      <tr><td>Present in Common Crawl (an open archive many models train on)</td><td><span class="tag no">ABSENT</span></td><td>Earned through links (4.5)</td></tr>
+      <tr><td><code>llms.txt</code></td><td><span class="tag no">MISSING</span></td><td>Optional, last (below)</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Crawler policy (decision B-4: allow all three kinds)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Purpose</th><th>Tokens to allow</th></tr></thead>
+    <tbody>
+      <tr><td>Search and AI answers</td><td><code>Googlebot</code>, <code>bingbot</code>, <code>OAI-SearchBot</code>, <code>Claude-SearchBot</code>, <code>PerplexityBot</code>, <code>Meta-WebIndexer</code>, <code>Applebot</code>, <code>DuckAssistBot</code>, <code>Amzn-SearchBot</code>, <code>MistralAI-Index</code></td></tr>
+      <tr><td>Live fetches when a user asks</td><td><code>ChatGPT-User</code>, <code>Claude-User</code>, <code>Perplexity-User</code>, <code>Meta-ExternalFetcher</code>, <code>MistralAI-User</code></td></tr>
+      <tr><td>Model training and grounding (we <em>want</em> models to learn us)</td><td><code>Google-Extended</code>, <code>GPTBot</code>, <code>ClaudeBot</code>, <code>Applebot-Extended</code>, <code>Meta-ExternalAgent</code>, <code>CCBot</code>, <code>MistralAI-Training</code></td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout dev"><span class="h">About llms.txt</span>
+    <p>A proposed plain-text summary of a site for language models. Google's guide lists it as unnecessary; no other assistant has confirmed reading it; an SE Ranking study of ~300,000 domains (Nov 2025) found no correlation with AI citations. It costs 30 minutes when generated from the database, so do it <em>last</em>, as a tidy fact sheet — not as a ranking lever.</p>
+  </div>
+
+  <h2 id="p5-4">5.4 Writing pages assistants quote</h2>
+  <ul>
+    <li><strong>Answer first.</strong> The first 40–60 words answer the question the page is named after.</li>
+    <li><strong>Headings phrased as people ask:</strong> "How long does a personalised scrapbook take?", "Can you deliver to Bengaluru in 5 days?"</li>
+    <li><strong>Concrete facts:</strong> prices in ₹, sizes in cm, days to make, days to deliver to Delhi, Mumbai and Bengaluru, exactly what to send us.</li>
+    <li><strong>Tables for anything compared</strong> — assistants lift tables almost verbatim.</li>
+    <li><strong>Quotes, statistics and sources.</strong> In the GEO study (IIT Delhi and Princeton, KDD 2024), adding quotations raised a page's visibility in generative answers by about 41%, statistics by about 33%, and citing sources by about 28%; keyword stuffing did worse than doing nothing. Vanshika's quotes ("most scrapbooks need 10–14 photos") and our own order data are exactly this.</li>
+    <li><strong>Name things fully:</strong> "GooglyWoogly Art", "Jaipur", the edition name — not just "we".</li>
+    <li><strong>Keep it fresh:</strong> visible update dates; seasonal pages refreshed every year.</li>
+  </ul>
+  <div class="grid2">
+    <div class="card"><div class="ct">Before (live today)</div><p>"STRING ART: EVERY PIECE IS CRAFTED WITH LOVE AND CARE"</p></div>
+    <div class="card"><div class="ct">After</div><p>"String Art: Papa is a hand-nailed string-art board that spells PAPA in coloured thread, made to order in 4 days by Vanshika Bhatia at GooglyWoogly Art in Jaipur. A birthday, Father's Day or first-salary gift from ₹1,599, delivered across India in 3–6 days." <span class="small">(Add the real size in cm.)</span></p></div>
+  </div>
+
+  <h2 id="p5-5">5.5 Mentions and entity building</h2>
+  <p>Assistants recommend brands that <em>other</em> sources talk about, and describe a brand with the facts they find most often. In Ahrefs' study of 75,000 brands (May 2025), <strong>branded web mentions</strong> had the strongest correlation with appearing in AI Overviews (0.664) — far above backlinks (0.218). Links still matter for Google rankings; for AI answers, being <em>talked about</em> matters more.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Where assistants read</th><th>Evidence</th><th>What we do</th></tr></thead>
+    <tbody>
+      <tr><td>Reddit, Quora</td><td>Reddit was the top cited source on every AI platform Semrush tested (Jul 2025); Reddit appears in 83.9% and Quora in 32% of Google's "Discussions and forums" results (Ahrefs, Aug 2026)</td><td>Genuine answers in gift-idea threads, affiliation disclosed, product named only when it truly fits. Never fake accounts or planted questions.</td></tr>
+      <tr><td>YouTube</td><td>18.8% of AI Overviews' top-10 cited sources (Profound)</td><td>Our videos with brand and product in title and description; creator collabs that say "GooglyWoogly Art" aloud.</td></tr>
+      <tr><td>"Best of" lists and gift guides</td><td>The pages assistants summarise for "best X" questions</td><td>The listicle campaign in 4.5 — the most direct route into recommendation answers.</td></tr>
+      <tr><td>Wikipedia, Wikidata</td><td>47.9% of ChatGPT's top-10 cited sources are Wikipedia (Profound)</td><td>Only after 2–3 independent press articles exist; an early Wikidata item gets deleted.</td></tr>
+      <tr><td>News and lifestyle press</td><td>Trusted, widely crawled</td><td>The PR calendar in 3.9; the annual India Gifting Report gives journalists and assistants numbers to cite.</td></tr>
+      <tr><td>Directories, review sites, company profiles</td><td>Where assistants check "is this business real?"</td><td>Same boilerplate, logo, founder, city and website on every listing (4.6); real reviews.</td></tr>
+      <tr><td>Google's knowledge panel</td><td>Google's own entity record</td><td>Claim it as soon as one appears for the brand or for Vanshika.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><span class="h">Disambiguation line for the About FAQ</span>
+    <p>"Is GooglyWoogly Art related to the Pond's 'Googly Woogly Wooksh' ad, or to other businesses called Googly Woogly? No. GooglyWoogly Art is an independent handmade gift studio in Jaipur, founded by artist Vanshika Bhatia." Stated once, it helps search engines and assistants keep them apart.</p>
+  </div>
+
+  <h2 id="p5-6">5.6 AI shopping and product feeds</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Program</th><th>Status (Oct 2026)</th><th>India?</th><th>Our move</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Google Merchant Center</strong> → free listings, Shopping Graph, AI Mode shopping</td><td>Free product listings available; AI Mode's shopping upgrade launched in India on 7 Apr 2026. Merchant Center requires that shoppers "fully complete the checkout process" with at least one conventional payment method (card, debit card, invoicing or payment on delivery).</td><td><span class="tag ok">YES</span></td><td><strong>The big one.</strong> Apply as soon as G-1 adds a conventional payment option at checkout. Availability must match across page, structured data and feed.</td></tr>
+      <tr><td>Google agentic checkout (Universal Commerce Protocol)</td><td>US, Canada, Australia, selected merchants; Google Pay integration. Google is testing a Flipkart "Buy" button inside Gemini and AI Mode in India (Sep 2026).</td><td><span class="tag no">NOT YET</span></td><td>Watch; feeds + on-site payment make us ready.</td></tr>
+      <tr><td><strong>OpenAI</strong> (ChatGPT product feeds, Instant Checkout)</td><td>Feeds for approved partners via chatgpt.com/merchants; the feed format targets the US; checkout runs on the Agentic Commerce Protocol with Stripe.</td><td><span class="tag no">NOT YET</span></td><td>ChatGPT already shows products it finds on the open web — complete product pages are what count today. Apply when India opens.</td></tr>
+      <tr><td><strong>Microsoft</strong> (Merchant Center, Copilot Checkout)</td><td>Copilot Checkout is US-only (Jan 2026). Microsoft says Merchant Center feeds "help organic Copilot results".</td><td><span class="tag warn">UNCLEAR</span></td><td>Submit the same feed once it exists (low effort).</td></tr>
+      <tr><td>Perplexity shopping</td><td>US merchant programs; India status unconfirmed.</td><td><span class="tag warn">UNCLEAR</span></td><td>Watch.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout warn"><span class="h">What this means for decision G-1</span>
+    <p>The on-site payment decision is now also the entry ticket to AI shopping in India. Three ways to satisfy Merchant Center's "conventional payment" rule:</p>
+    <ul>
+      <li><strong>Recommended: an optional on-site UPI/card payment</strong> through a gateway (Razorpay, Cashfree or PhonePe PG), with "confirm on WhatsApp first" still offered. Clean approval, higher close rate with strangers, a fee only per transaction.</li>
+      <li><strong>Cash on delivery for ready-to-ship items only.</strong> "Payment on delivery" counts, but returned COD parcels of personalised work can't be resold — keep personalised items prepaid.</li>
+      <li><strong>Apply as-is, framing the WhatsApp payment link as invoicing.</strong> Cheapest, but the checkout doesn't take payment, so expect disapproval.</li>
+    </ul>
+    <p><strong>And fix the product data now:</strong> made-to-order items are marked <code>PreOrder</code>, which Google defines as "available for pre-order" (unreleased products needing an availability date). Google doesn't support <code>MadeToOrder</code>. Use <code>InStock</code> and put the 2–5 making days in <code>shippingDetails → deliveryTime → handlingTime</code> (A26).</p>
+  </div>
+
+  <h2 id="p5-7">5.7 Measuring AI visibility</h2>
+  <h3>The prompt panel (first Monday of every month, 60–90 minutes)</h3>
+  <p>Ask the same 40 questions in 7 assistants — ChatGPT, Gemini, Google AI Mode / AI Overviews, Perplexity, Copilot, Meta AI on WhatsApp, Claude — in a fresh session with location India. Record for each answer: are we mentioned, in what position, are the facts right, which competitors appear, which sources are cited. The cited sources become next month's outreach list.</p>
+  <div class="grid2">
+    <div class="card"><div class="ct">Gift questions (1–22)</div><ol>
+      <li>Unique handmade gift for my boyfriend's birthday in India under ₹1,000</li>
+      <li>Personalised gift for girlfriend delivered in India within 5 days</li>
+      <li>What should I gift my dad from my first salary?</li>
+      <li>Gift for parents' 25th anniversary in India</li>
+      <li>Rakhi gift for a brother who lives in another city</li>
+      <li>Bhai Dooj gift for sister under ₹500</li>
+      <li>Karwa Chauth gift ideas for wife</li>
+      <li>Valentine's week gift for each day, India</li>
+      <li>Long-distance relationship gift ideas, India</li>
+      <li>Handmade farewell gift for a colleague</li>
+      <li>Teachers' Day gift ideas from students</li>
+      <li>Wedding return gifts under ₹200 that guests keep</li>
+      <li>Corporate Diwali gifts for employees under ₹500</li>
+      <li>Employee welcome kit ideas, India</li>
+      <li>Where can I buy a handmade scrapbook online in India?</li>
+      <li>Personalised magazine cover gift, India</li>
+      <li>Chocolate message board gift for boyfriend</li>
+      <li>Custom string art portrait, India</li>
+      <li>Kinder Joy bouquet online</li>
+      <li>Teddy bear bouquet delivery, India</li>
+      <li>Is a currency-note money cake legal?</li>
+      <li>Custom illustrated mini frame gift</li>
+    </ol></div>
+    <div class="card"><div class="ct">Local, brand, comparison, Hinglish (23–40)</div><ol start="23">
+      <li>Best gift shop in Jaipur for customised gifts</li>
+      <li>Same-day gift delivery in Jaipur</li>
+      <li>Handmade gifts from Jaipur to send abroad</li>
+      <li>Return gifts for a wedding in Jaipur</li>
+      <li>Corporate gift supplier in Jaipur</li>
+      <li>Scrapbook workshop in Jaipur</li>
+      <li>What is GooglyWoogly Art?</li>
+      <li>Is googlywoogly.art trustworthy?</li>
+      <li>GooglyWoogly Art reviews</li>
+      <li>Who is Vanshika Bhatia of GooglyWoogly Art?</li>
+      <li>GooglyWoogly Art delivery time and return policy</li>
+      <li>Handmade personalised gift websites in India, more personal than big gift sites</li>
+      <li>Women-owned small gift businesses in India</li>
+      <li>Etsy alternatives for handmade gifts in India</li>
+      <li>Scrapbook vs explosion box: which is a better gift?</li>
+      <li>Papa ke liye birthday gift kya de?</li>
+      <li>Girlfriend ke liye handmade gift ideas</li>
+      <li>Bhai ke liye rakhi gift under 500</li>
+    </ol></div>
+  </div>
+  <h3>Other signals</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Signal</th><th>Where</th></tr></thead>
+    <tbody>
+      <tr><td>Copilot and Bing AI citations, cited pages, sample queries</td><td>Bing Webmaster Tools → AI Performance (preview since Feb 2026)</td></tr>
+      <tr><td>Impressions in Google's generative AI features</td><td>Search Console → Generative AI reports (all sites since 31 Aug 2026); clicks are inside the normal Web totals</td></tr>
+      <tr><td>How our Instagram posts perform in Google Search</td><td>Search Console → platform properties (Jul 2026)</td></tr>
+      <tr><td>Visits referred by assistants</td><td>Admin analytics: an "AI assistants" channel for referrers <code>chatgpt.com</code>, <code>perplexity.ai</code>, <code>gemini.google.com</code>, <code>copilot.microsoft.com</code>, <code>claude.ai</code>, <code>meta.ai</code>, <code>grok.com</code> and links tagged <code>utm_source=chatgpt.com</code> <span class="tag a">A</span>. AI Overviews and AI Mode arrive as google.com.</td></tr>
+      <tr><td>Index presence</td><td>Quarterly: Bing indexed pages; whether Common Crawl's latest crawl contains us</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+
+<!-- PART 6 -->
+<section class="newpage" id="p6">
+  <div class="part-kicker">Part 6</div>
+  <h1 class="part">Roadmap, numbers and guardrails</h1>
+  <p class="part-intro">How the five parts fit together quarter by quarter, how we'll know it's working, what Amar builds, what it costs, and the lines we don't cross.</p>
+
+  <h2 id="p6-1">6.1 24-month roadmap</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Quarter</th><th>Brand</th><th>Search (SEO)</th><th>AI assistants</th><th>Sales moments · B2B</th><th>Exit test</th></tr></thead>
+    <tbody>
+      <tr><td class="d">Q4 2026<br>Oct–Dec</td><td>Real photos replace stock/AI · boilerplates everywhere · googly-eye wordmark and mascot drafted · googly eyes on every parcel · Googly Moments starts · Udyam registration · trademark clearance opinion, then filing (or an early rename if the opinion says so)</td><td>Host fix · duplicates and redirects · schema upgrade · Bing + IndexNow · 8 gift pages · 3 guides · <code>/jaipur</code> · 15 directory citations</td><td>Crawler policy · <code>llms.txt</code> · facts on About + <code>/press</code> · first prompt-panel baseline (Nov) · AI-referral channel in analytics</td><td>Diwali, Bhai Dooj, weddings, Christmas, New Year · corporate sheet to 50 contacts</td><td>One host, zero duplicates · Bing indexing us · 25 referring domains · 25 reviews</td></tr>
+      <tr><td class="d">Q1 2027<br>Jan–Mar</td><td>New wordmark live on site, packaging and profiles · first café workshop · Jaipur Literature Festival-week pop-up if feasible · press kit · Valentine's gift-guide pitches sent by 5 Jan</td><td>Guides 3 → 20 · reviews on product pages · gift-finder quiz · Valentine's, Women's Day, Holi pages · 20 listicle pitches</td><td>Crunchbase and LinkedIn consistent · genuine Reddit/Quora answers · prompt panel monthly</td><td>Valentine's week machine · Women's Day team gifts · <strong>G-1 build</strong>: optional on-site payment → Merchant Center</td><td>Best week ever (Valentine's) · on-site payment live · 40 referring domains · 60 reviews</td></tr>
+      <tr><td class="d">Q2 2027<br>Apr–Jun</td><td>India Gifting Survey (Instagram polls + anonymised order data) in May · Mother's and Father's Day campaigns · office team workshops · "The Googly Issue" rename live</td><td>Guides 20 → 30 · 30 gift pages · free product listings on Google (after G-1) · long YouTube video monthly</td><td>Product feed to AI shopping programs open to Indian merchants · correct any wrong facts assistants repeat</td><td>Mother's Day, Father's Day, farewell season, weddings II, onboarding kits</td><td>60 referring domains · 1,500 non-brand clicks/month · 100 reviews · 10% prompt share</td></tr>
+      <tr><td class="d">Q3 2027<br>Jul–Sep</td><td>Publish the <strong>India Gifting Report 2027</strong> (July) → national press · Rakhi campaign · award applications · "Jaipur in a frame" line</td><td>Rakhi pages refreshed by 1 Jul · NRI pages (if international cards) · Hindi pilot (10 pages) · 2028 calendar page</td><td>Report statistics start getting cited · listicle inclusions land</td><td>Rakhi (second-biggest window) · Teachers' Day schools · corporate Diwali pipeline from 1 Sep</td><td>90 referring domains · 3,000 non-brand clicks/month · 15% prompt share</td></tr>
+      <tr><td class="d">Q4 2027<br>Oct–Dec</td><td>Diwali "Make them go googly" campaign · year-end recap · repeat-customer perks · a packing helper</td><td>~195 pages · corporate case studies · Diwali pages refreshed</td><td>Claim the Google knowledge panel if it appears · 20% prompt share</td><td>Diwali with 5 repeat corporate accounts · weddings · Christmas</td><td>120 referring domains · 5,000 non-brand clicks · 300 reviews · 50 orders/week</td></tr>
+      <tr><td class="d">2028 H1<br>Jan–Jun</td><td>DIY kits nationally · online workshops · second survey · podcasts and TEDx · brand sheet v2 (same assets)</td><td>Guides 65 → 90 · Hindi expansion if the pilot earned clicks · Amazon/Etsy listings if GST is done</td><td>25% prompt share · ready for assistant checkout (feeds + on-site payment)</td><td>Valentine's 2028 with two makers · Mother's/Father's Day</td><td>160 referring domains · 9,000 non-brand clicks</td></tr>
+      <tr><td class="d">2028 Q3<br>Jul–Sep</td><td>India Gifting Report 2028 · Rakhi 2028</td><td>~265 pages</td><td>30% prompt share</td><td>Rakhi · corporate Diwali pipeline</td><td>200 referring domains · 12,000 non-brand clicks · 80 orders/week · plan year 3</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p6-2">6.2 Scorecard and targets</h2>
+  <p>Monday, 20 minutes, one sheet. Targets are directional until four weeks of baseline exist; then set absolute numbers and keep them for a quarter.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Layer</th><th>Metric</th><th>Where</th><th class="n">Dec 26</th><th class="n">Jun 27</th><th class="n">Dec 27</th><th class="n">Sep 28</th></tr></thead>
+    <tbody>
+      <tr><td rowspan="4">Business</td><td>Confirmed orders per week</td><td>Admin → Orders</td><td class="n">10</td><td class="n">25</td><td class="n">50</td><td class="n">80</td></tr>
+      <tr><td>WhatsApp close rate (confirmed ÷ placed)</td><td>Admin</td><td class="n">60%</td><td class="n">65%</td><td class="n">70%</td><td class="n">70%</td></tr>
+      <tr><td>Average order value</td><td>Admin</td><td class="n">₹1,200</td><td class="n">₹1,400</td><td class="n">₹1,500</td><td class="n">₹1,600</td></tr>
+      <tr><td>Corporate accounts won (cumulative)</td><td>Admin → CRM</td><td class="n">2</td><td class="n">5</td><td class="n">10</td><td class="n">15</td></tr>
+      <tr><td rowspan="4">Brand</td><td>Branded searches per month</td><td>Search Console (queries containing "googly")</td><td class="n">100</td><td class="n">300</td><td class="n">1,000</td><td class="n">2,500</td></tr>
+      <tr><td>Genuine reviews (all platforms)</td><td>Site, Google, directories</td><td class="n">25</td><td class="n">100</td><td class="n">300</td><td class="n">600</td></tr>
+      <tr><td>Repeat-customer share</td><td>Admin</td><td class="n">—</td><td class="n">15%</td><td class="n">20%</td><td class="n">25%</td></tr>
+      <tr><td>Reaction videos received per month</td><td>WhatsApp label</td><td class="n">4</td><td class="n">12</td><td class="n">25</td><td class="n">40</td></tr>
+      <tr><td rowspan="4">Search</td><td>Indexed pages (Google)</td><td>Search Console → Pages</td><td class="n">40</td><td class="n">110</td><td class="n">190</td><td class="n">260</td></tr>
+      <tr><td>Non-brand clicks per month</td><td>Search Console</td><td class="n">150</td><td class="n">1,500</td><td class="n">5,000</td><td class="n">12,000</td></tr>
+      <tr><td>Searches where we're in the top 10</td><td>Search Console (avg. position ≤10)</td><td class="n">20</td><td class="n">100</td><td class="n">300</td><td class="n">700</td></tr>
+      <tr><td>Referring domains</td><td>Search Console → Links; Bing Webmaster Tools</td><td class="n">25</td><td class="n">60</td><td class="n">120</td><td class="n">200</td></tr>
+      <tr><td rowspan="3">AI</td><td>Prompt panel: answers mentioning us (40 prompts × 7 assistants)</td><td>Monthly sheet (5.7)</td><td class="n">baseline</td><td class="n">10%</td><td class="n">20%</td><td class="n">30%</td></tr>
+      <tr><td>Answers that state our facts correctly</td><td>Same sheet</td><td class="n">—</td><td class="n">90%</td><td class="n">100%</td><td class="n">100%</td></tr>
+      <tr><td>Sessions from AI assistants per month</td><td>Admin analytics, "AI assistants" channel</td><td class="n">track</td><td class="n">150</td><td class="n">600</td><td class="n">1,500</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Decision rules.</strong> A Reel format under 50% of median watch time after 6 tries is retired; the top 20% get three variants. A creator with zero attributed orders after 2 sends is retired. A page with impressions but under 1% click-through after 4 weeks gets a new title; no impressions after 8 weeks → merge it into a stronger page. A channel with no confirmed order in two occasion cycles becomes "repost only".</p>
+  <p><strong>UTM rule (every link):</strong> <code>utm_source</code> = instagram · pinterest · youtube · whatsapp · email · linkedin · insert · popup · <code>utm_medium</code> = bio · story · reel · dm · status · broadcast · pin · short · newsletter · qr · <code>utm_campaign</code> = <code>{occasion}-{yyyymm}</code> or <code>evergreen</code> · <code>utm_content</code> = the asset.</p>
+</section>
+
+
+<section id="p6b">
+  <h2 id="p6-3">6.3 Engineering backlog</h2>
+  <p>A0–A23 are the 12-month items from <code>docs/19</code> (host fix, slug and duplicate redirects, empty categories, titles, gift pages, "order by" banner, <code>/links</code>, real Instagram grid, orders-by-source, product feeds, reviews, "Drop a hint", guides, <code>/jaipur</code>, ready-to-ship flag, newsletter sync). The long-term additions:</p>
+  <div class="tw"><table>
+    <thead><tr><th>ID</th><th>Item</th><th>Part</th><th>Effort</th><th>When</th></tr></thead>
+    <tbody>
+      <tr><td class="n">A24</td><td>Homepage canonical + Organization + WebSite structured data; About/Contact page types</td><td>4.1</td><td>S</td><td class="d">Week 1</td></tr>
+      <tr><td class="n">A25</td><td>Title template appends the brand once; written meta descriptions</td><td>4.1</td><td>XS</td><td class="d">Week 1</td></tr>
+      <tr><td class="n">A26</td><td>Product data: <code>InStock</code> + <code>shippingDetails</code> (handling from lead time, transit, rate) + <code>hasMerchantReturnPolicy</code> + <code>og:type</code> product (<code>lib/seo/jsonld.tsx</code> maps made-to-order to <code>PreOrder</code> today)</td><td>4.1, 5.6</td><td>S</td><td class="d">Week 2</td></tr>
+      <tr><td class="n">A27</td><td>Explicit crawler groups in <code>app/robots.ts</code>; Vercel firewall check; Search Console generative-AI setting</td><td>5.3</td><td>XS</td><td class="d">Week 2</td></tr>
+      <tr><td class="n">A28</td><td>IndexNow: key file, ping from the existing revalidate hooks on publish/update/delete, admin "ping all"; Bing Webmaster Tools</td><td>4.1, 5.2</td><td>S</td><td class="d">Week 2</td></tr>
+      <tr><td class="n">A29</td><td>Sitemap: real last-modified for CMS pages, image entries, gift and guide page types</td><td>4.1</td><td>S</td><td class="d">Week 3</td></tr>
+      <tr><td class="n">A30</td><td>Share images: real default card; category/collection images; generated cards for guides</td><td>4.1</td><td>S–M</td><td class="d">Week 3</td></tr>
+      <tr><td class="n">A31</td><td>Founder page <code>/about/vanshika-bhatia</code> with Person data; facts block on About; disambiguation FAQ</td><td>3.5, 5.5</td><td>S</td><td class="d">Nov</td></tr>
+      <tr><td class="n">A32</td><td><code>/press</code>, <code>/reviews</code>, <code>/delivery</code>, <code>/reactions</code> pages</td><td>3.9, 5.3</td><td>S</td><td class="d">Nov–Dec</td></tr>
+      <tr><td class="n">A33</td><td>"AI assistants" channel in admin analytics (referrer list + <code>utm_source=chatgpt.com</code>)</td><td>5.7</td><td>XS</td><td class="d">Nov</td></tr>
+      <tr><td class="n">A34</td><td>Gift pages <code>/gifts/[slug]</code> with admin-managed copy, FAQs and product rules (by occasion and recipient tags)</td><td>4.2</td><td>M</td><td class="d">Oct–Nov</td></tr>
+      <tr><td class="n">A35</td><td>Guides <code>/guides/[slug]</code>: Article data, author, <code>dateModified</code>, contents list, product embeds</td><td>4.3</td><td>M</td><td class="d">Nov–Dec</td></tr>
+      <tr><td class="n">A36</td><td>Internal-link module: "Gift ideas for…" on products, related guides, siblings</td><td>4.2</td><td>S</td><td class="d">Dec</td></tr>
+      <tr><td class="n">A37</td><td>Reviews with consent flags; ratings data only from real reviews; review request after delivery</td><td>3.9</td><td>M</td><td class="d">Dec</td></tr>
+      <tr><td class="n">A38</td><td>"Never Forget" reminders: opt-in form, dates table, daily cron, WhatsApp/email template</td><td>3.6</td><td>M</td><td class="d">Q1 2027</td></tr>
+      <tr><td class="n">A39</td><td>Gift-finder quiz, Valentine's week planner, gifting-calendar page</td><td>4.2</td><td>M</td><td class="d">Q1 2027</td></tr>
+      <tr><td class="n">A40</td><td>Image SEO: slug-based Cloudinary public IDs on upload; <code>max-image-preview:large</code></td><td>4.7</td><td>S</td><td class="d">Q1 2027</td></tr>
+      <tr><td class="n">A41</td><td>VideoObject for product videos + video sitemap</td><td>4.7</td><td>S</td><td class="d">Q1 2027</td></tr>
+      <tr><td class="n">A42</td><td>Structured-data shape tests in CI</td><td>4.1</td><td>S</td><td class="d">Q1 2027</td></tr>
+      <tr><td class="n">A43</td><td><strong>G-1:</strong> optional on-site UPI/card payment; Google Merchant Center; Microsoft Merchant Center feed</td><td>5.6</td><td>L</td><td class="d">Feb–Mar 2027</td></tr>
+      <tr><td class="n">A44</td><td><code>llms.txt</code> generated from the database (optional)</td><td>5.3</td><td>XS</td><td class="d">Q1 2027</td></tr>
+      <tr><td class="n">A45</td><td>Hindi pilot: <code>/hi/</code> routes, <code>hreflang</code>, 10 pages</td><td>4.8</td><td>M</td><td class="d">Q3 2027</td></tr>
+      <tr><td class="n">A46</td><td>NRI pages + international card payments</td><td>4.8</td><td>M</td><td class="d">Q3 2027</td></tr>
+      <tr><td class="n">A47</td><td>Workshop booking page and event structured data</td><td>3.6</td><td>S</td><td class="d">Q1 2027</td></tr>
+      <tr><td class="n">A48</td><td>Admin "SEO health" card: indexable pages, pages without descriptions, products without 3 photos, missing alt text</td><td>4.1</td><td>S</td><td class="d">Q2 2027</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+
+<section id="p6d">
+  <h2 id="p6-4">6.4 Costs</h2>
+  <p>The plan needs no media budget. These are the small, unavoidable costs, most of them priced into products.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Item</th><th>Cost</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Content, SEO, social, WhatsApp Business, Search Console, Bing Webmaster Tools, Pinterest, YouTube, LinkedIn, free directory tiers</td><td class="n">₹0</td><td>Time, not money</td></tr>
+      <tr><td>Googly eyes on every parcel</td><td class="n">₹1–2 / parcel</td><td>Bulk packs</td></tr>
+      <tr><td>Signature unboxing (kraft box, pink tissue, seal sticker, name tag, insert card)</td><td class="n">₹8–15 / parcel</td><td>Priced into products</td></tr>
+      <tr><td>Insert cards with QR</td><td class="n">₹1–3 each</td><td>Print 500 at a time</td></tr>
+      <tr><td>Samples for creators and press</td><td class="n">₹4k–12k / quarter</td><td>Cost of goods for 6–10 pieces</td></tr>
+      <tr><td>Workshops</td><td class="n">₹150–300 / seat</td><td>Materials, covered by the ticket; partner cafés usually host free</td></tr>
+      <tr><td>Trademark filing</td><td class="n">₹13,500</td><td>₹4,500 per class × classes 16, 20, 35, e-filed by Vanshika as an individual; attorney clearance opinion extra; class 41 later (3.10)</td></tr>
+      <tr><td>Udyam (MSME) registration</td><td class="n">₹0</td><td>Online</td></tr>
+      <tr><td>GST registration</td><td class="n">₹0 + CA fee</td><td>See 3.10</td></tr>
+      <tr><td>Payment gateway (G-1)</td><td class="n">≈2% / transaction</td><td>Typical card rate; compare Razorpay, Cashfree and PhonePe PG for UPI pricing and setup fees</td></tr>
+      <tr><td>Hosting</td><td class="n">≈ US$20 / month</td><td>Vercel Pro, only if the project is on the non-commercial Hobby plan</td></tr>
+      <tr><td>Paid SEO or AI-visibility tools</td><td class="n">₹0 in year 1</td><td>Search Console, Bing Webmaster Tools and the manual prompt panel are enough</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+
+<section id="p6c">
+  <h2 id="p6-5">6.5 Risks and guardrails</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Risk</th><th>Guardrail</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Google spam policies</strong>: scaled content abuse, doorway pages, link spam, site reputation abuse</td><td>No bought links, link networks or paid placements in other sites' coupon or partner sections. No mass-generated pages. Every page reviewed by a person and carrying first-hand detail.</td></tr>
+      <tr><td><strong>Self-promotional "best of" lists</strong> that rank ourselves first</td><td>Don't publish them. Publish honest comparisons ("scrapbook vs explosion box vs magazine") and earn places on other people's lists.</td></tr>
+      <tr><td><strong>AI assistants repeating wrong facts</strong> (prices, policies, confusion with the Pond's ad or other "Googly Woogly" businesses)</td><td>One fact set everywhere (boilerplates, About facts, <code>llms.txt</code>, directories); fix outdated listings at the source; a disambiguation line in the About FAQ.</td></tr>
+      <tr><td><strong>Platform dependence</strong> (Instagram reach swings, account restrictions)</td><td>Grow owned channels: email list, WhatsApp opt-ins, site traffic. Back up the content bank and reaction library monthly.</td></tr>
+      <tr><td><strong>Hosting terms</strong>: Vercel's free Hobby plan is for non-commercial use</td><td>If the project is on Hobby, move to Vercel Pro (about $20/month) or a host whose free tier allows commercial use before Diwali traffic. A suspension takes the store and its rankings offline.</td></tr>
+      <tr><td><strong>Name and trademark conflict</strong>: "Googly Woogly" is registered by others in classes 28, 30, 35 and 41, one of them a Rajasthan gift seller</td><td>Clearance opinion this month, before packaging or logo spend; file in classes 16, 20 and 35 if the opinion allows; keep a rename option open until it does (3.10).</td></tr>
+      <tr><td><strong>Privacy (DPDP Act 2023)</strong>: customer photos, reaction videos, reminder dates</td><td>Explicit opt-in recorded in WhatsApp or a form; easy opt-out; never use a face or name without written consent.</td></tr>
+      <tr><td><strong>Influencer disclosure</strong> (ASCI guidelines, CCPA endorsement rules)</td><td>Gifted collaborations carry the paid-partnership label and "#gifted"/"#collab".</td></tr>
+      <tr><td><strong>Dark patterns</strong> (CCPA guidelines, 2023)</td><td>No fake timers or false scarcity; shipping shown before checkout; no pre-ticked add-ons.</td></tr>
+      <tr><td><strong>Capacity and burnout</strong></td><td>The cadence in 2.8 is a ceiling. Batch on Sundays; cap personalised slots in peak weeks; hire packing help at ~40 orders a week.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="p6-6">6.6 Decisions needed</h2>
+  <div class="tw"><table>
+    <thead><tr><th>ID</th><th>Decision</th><th>Owner</th><th>Recommendation</th></tr></thead>
+    <tbody>
+      <tr><td class="n">H-1</td><td>Which host is canonical: <code>googlywoogly.art</code> or <code>www</code>?</td><td><span class="tag a">A</span></td><td><strong>The apex.</strong> The app already uses it in every canonical, sitemap and share card; only the Vercel domain setting changes. Use a 308 for www.</td></tr>
+      <tr><td class="n">G-1</td><td>Optional on-site payment (UPI/Razorpay; international cards later), WhatsApp still the default</td><td><span class="tag v">V</span> <span class="tag a">A</span></td><td><strong>Yes, build in Feb–Mar 2027.</strong> Required for Google's free product listings and the AI shopping surfaces (5.6); lifts close rate with strangers; per-transaction fees only.</td></tr>
+      <tr><td class="n">G-2</td><td>Free-shipping threshold</td><td><span class="tag v">V</span></td><td>₹1,499 (₹999 in festival weeks).</td></tr>
+      <tr><td class="n">G-3</td><td>₹399–499 entry line</td><td><span class="tag v">V</span></td><td>Yes, before Bhai Dooj.</td></tr>
+      <tr><td class="n">G-4</td><td>Jaipur same-day delivery and studio pickup</td><td><span class="tag v">V</span></td><td>Yes, Mon–Sat, 2 pm cut-off.</td></tr>
+      <tr><td class="n">G-5</td><td>Instagram handle migration</td><td><span class="tag v">V</span></td><td>Yes if <code>googlywoogly.art</code> or <code>googlywooglyart</code> is free.</td></tr>
+      <tr><td class="n">B-1</td><td>Brand idea and identity</td><td><span class="tag v">V</span></td><td>Adopt "Make them go googly" and the googly-eye system; don't change them for 24 months.</td></tr>
+      <tr><td class="n">B-2</td><td>Signature product</td><td><span class="tag v">V</span></td><td>The personalised magazine, renamed "The Googly Issue".</td></tr>
+      <tr><td class="n">B-3</td><td>Trademark and name</td><td><span class="tag v">V</span></td><td><strong>Get an attorney's clearance opinion this month.</strong> If it allows, e-file "GOOGLYWOOGLY ART" word + googly-eye logo in classes 16, 20 and 35 (₹13,500). If the risk is real, choose a more distinctive mark or rename now, while it's cheap (3.10).</td></tr>
+      <tr><td class="n">B-4</td><td>Let AI crawlers, including training crawlers, read the site?</td><td><span class="tag v">V</span> <span class="tag a">A</span></td><td><strong>Yes.</strong> We want models to know us; nothing public on the site is secret; admin, cart and checkout stay blocked for everyone.</td></tr>
+      <tr><td class="n">B-5</td><td>Hindi pages</td><td><span class="tag v">V</span> <span class="tag a">A</span></td><td>10-page pilot in 2027 H2.</td></tr>
+      <tr><td class="n">Input</td><td>Founding year; Instagram followers and reach; orders and sessions per month; newsletter size; Search Console access for both</td><td><span class="tag v">V</span> <span class="tag a">A</span></td><td>Needed for the boilerplates and the absolute targets.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+
+<section id="p6e">
+  <h2 id="p6-7">6.7 Sources</h2>
+  <p class="small">Live-site audit, crawler tests, DNS, Bing, Common Crawl and Wayback checks, and Google India autocomplete were run directly on 11 Oct 2026. Everything else is from the sources below (accessed 11 Oct 2026). Where a source was third-party or couldn't be confirmed, the text says so.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Topic</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>Festival dates 2026–27</td><td>Drik Panchang monthly festival pages: <a href="https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2026">Oct 2026</a>, <a href="https://www.drikpanchang.com/festivals/month/festivals-november.html?year=2026">Nov 2026</a>, <a href="https://www.drikpanchang.com/festivals/month/festivals-august.html?year=2027">Aug 2027</a>, <a href="https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2027">Oct 2027</a>, <a href="https://www.drikpanchang.com/calendars/hindu/hinducalendar.html?year=2027">Hindu calendar 2027</a></td></tr>
+      <tr><td>OpenAI crawlers</td><td><a href="https://developers.openai.com/api/docs/bots">developers.openai.com/api/docs/bots</a></td></tr>
+      <tr><td>Anthropic crawlers</td><td><a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler">support.claude.com (updated 7 Apr 2026)</a></td></tr>
+      <tr><td>Perplexity crawlers</td><td><a href="https://docs.perplexity.ai/guides/bots">docs.perplexity.ai/guides/bots</a></td></tr>
+      <tr><td>Google crawlers, Google-Extended</td><td><a href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers">developers.google.com (updated 14 Jul 2026)</a></td></tr>
+      <tr><td>Apple crawlers</td><td><a href="https://support.apple.com/en-us/119829">support.apple.com/en-us/119829 (4 Sep 2026)</a></td></tr>
+      <tr><td>Meta crawlers incl. Meta-WebIndexer</td><td><a href="https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/">developers.facebook.com</a></td></tr>
+      <tr><td>Vercel bot rules (off by default)</td><td><a href="https://vercel.com/docs/vercel-firewall/vercel-waf/managed-rulesets">Vercel managed rulesets (10 Sep 2026)</a>; <a href="https://vercel.com/docs/domains/deploying-and-redirecting">Vercel domains and redirects</a></td></tr>
+      <tr><td>Google AI features and AI optimisation guide</td><td><a href="https://developers.google.com/search/docs/appearance/ai-features">AI features (10 Dec 2025)</a>; <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">AI optimization guide (10 Jul 2026)</a>; <a href="https://blog.google/products-and-platforms/products/search/new-controls-website-owners/">Search generative-AI controls (Jun–Aug 2026)</a>; <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports">Generative AI reports</a>; <a href="https://developers.google.com/search/blog/2026/07/search-console-social-video-platforms">platform properties</a></td></tr>
+      <tr><td>AI Mode in India</td><td><a href="https://blog.google/intl/en-in/products/supercharging-search-for-india-new-languages-in-ai-mode-search-live-debuts/">Google India, new languages (8 Oct 2025)</a>; <a href="https://blog.google/intl/en-in/products/explore-communicate/new-ways-google-is-using-ai-to-make-shopping-easier/">AI Mode shopping in India (7 Apr 2026)</a>; <a href="https://ianslive.in/google-searchs-ai-mode-now-available-in-hindi-globally--20250909110040">Hindi (IANS, 9 Sep 2025)</a></td></tr>
+      <tr><td>Merchant Center requirements, availability values</td><td><a href="https://support.google.com/merchants/answer/6363310">Merchant Center guidelines</a>; <a href="https://support.google.com/merchants/answer/9199328">Free listings</a>; <a href="https://support.google.com/merchants/answer/6324448">availability</a>; <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing">merchant listing structured data (8 Sep 2026)</a>; <a href="https://support.google.com/merchants/answer/16837055">agentic checkout (UCP)</a></td></tr>
+      <tr><td>AI shopping programs</td><td><a href="https://developers.openai.com/commerce/guides/get-started">OpenAI commerce</a>; <a href="https://about.ads.microsoft.com/en/blog/post/january-2026/conversations-that-convert-copilot-checkout-and-brand-agents">Microsoft Copilot Checkout (Jan 2026)</a>; <a href="https://www.freepressjournal.in/tech/google-tests-flipkart-buy-button-inside-gemini-ai-mode-in-india">Flipkart button test in India (Sep 2026)</a></td></tr>
+      <tr><td>Bing and IndexNow</td><td><a href="https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview">Bing AI Performance (10 Feb 2026)</a>; <a href="https://blogs.bing.com/search/February-2026/Elevating-the-Role-of-Grounding-on-the-AI-Web">Bing grounding (12 Feb 2026)</a>; <a href="https://www.indexnow.org/searchengines.json">IndexNow members</a></td></tr>
+      <tr><td>Claude web search provider</td><td><a href="https://simonwillison.net/2025/Mar/21/anthropic-use-brave/">Simon Willison on Anthropic's Brave subprocessor (21 Mar 2025)</a></td></tr>
+      <tr><td>What drives AI citations</td><td><a href="https://ahrefs.com/blog/ai-overview-brand-correlation/">Ahrefs brand mentions (26 May 2025)</a>; <a href="https://ahrefs.com/blog/ai-overview-citations-top-10/">Ahrefs AI Overview citations (2 Mar 2026)</a>; <a href="https://www.semrush.com/blog/ai-mode-comparison-study/">Semrush (21 Jul 2025)</a>; <a href="https://www.tryprofound.com/blog/ai-platform-citation-patterns">Profound (Aug 2025)</a>; <a href="https://ahrefs.com/blog/discussions-and-forums-serps/">Ahrefs forums (27 Aug 2026)</a>; <a href="https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update">Seer Interactive (4 Nov 2025)</a>; <a href="https://arxiv.org/abs/2311.09735">GEO paper, KDD 2024</a></td></tr>
+      <tr><td>llms.txt</td><td><a href="https://llmstxt.org/">llmstxt.org</a>; <a href="https://seranking.com/blog/llms-txt/">SE Ranking study (7 Nov 2025)</a></td></tr>
+      <tr><td>Journalist-request platforms</td><td><a href="https://featured.com/pricing">Featured</a>; <a href="https://www.qwoted.com/pricing/">Qwoted</a>; <a href="https://www.sourcebottle.com/">SourceBottle</a></td></tr>
+      <tr><td>AI assistant offers in India</td><td><a href="https://www.digit.in/news/apps/chatgpt-gemini-and-perplexity-pro-paid-subscriptions-are-now-free-in-india-heres-how-to-get-them.html">Digit</a>; <a href="https://techmitra.in/free-ai-offers-in-india-2025/">TechMitra (offer windows, Jul 2026)</a>; <a href="https://yourstory.com/ai-story/how-to-get-chatgpt-go-for-free-in-india">YourStory</a></td></tr>
+      <tr><td>AI for gift ideas (US survey)</td><td><a href="https://ppc.land/53-of-holiday-shoppers-will-buy-only-from-last-years-stores-optimove-finds/">Optimove Holiday Shopping Report 2026, via PPC Land</a></td></tr>
+      <tr><td>Pinterest Verified Merchant Program</td><td><a href="https://business.pinterest.com/en-in/verified-merchant-program">business.pinterest.com/en-in</a></td></tr>
+      <tr><td>Etsy and Indian sellers (third-party)</td><td><a href="https://shipglobal.in/blogs/etsy-new-sellers/">ShipGlobal</a></td></tr>
+      <tr><td>Google Business Profile eligibility</td><td><a href="https://support.google.com/business/answer/7039811">Google Business Profile help</a></td></tr>
+      <tr><td>GIPHY brand channels (third-party)</td><td><a href="https://skedsocial.com/blog/getting-your-giphy-on-the-ultimate-guide-for-creating-searchable-instagram-stickers">Sked Social</a></td></tr>
+      <tr><td>Trademark fees and classes</td><td><a href="https://ipindia.gov.in/pages/trade-marks/learn/forms-and-official-fees">IP India forms and fees</a>; <a href="https://nclpub.wipo.int/enfr/?class_number=16&amp;version=20260101">WIPO Nice classification, 2026</a></td></tr>
+      <tr><td>Existing "Googly Woogly" marks</td><td><a href="https://www.quickcompany.in/trademarks?q=googly+woogly">QuickCompany copy of the Indian register</a> (IP India's own search needs a login)</td></tr>
+      <tr><td>Pond's "Googly Woogly Wooksh" ad</td><td><a href="https://www.socialsamosa.com/2020/12/brand-saga-ponds-cold-cream-advertising-journey">Social Samosa, Pond's Cold Cream advertising history (Dec 2020)</a></td></tr>
+      <tr><td>Press contacts</td><td><a href="https://thebetterindia.com/pages/contact-us">The Better India</a>; <a href="https://homegrown.co.in/homegrown-creators/homegrown-wants-to-publish-your-stories-send-us-your-pitches">Homegrown pitches</a>; <a href="https://elle.in/contact-us">ELLE India</a>; <a href="https://firstindia.co.in/pages/contact-us">First India</a>; <a href="https://www.pinkcitypost.com/contact-pinkcity-post/">PinkCity Post</a>; <a href="https://www.shethepeople.tv/pages/write-a-blog">SheThePeople</a>; <a href="https://30stades.com/enterprise/from-rs-5000-per-month-to-rs-8-crore-revenues-how-this-jaipur-man-built-successful-gifting-business">30 Stades (Jaipur gifting profile)</a></td></tr>
+      <tr><td>Directories</td><td><a href="https://help.indiamart.com/knowledge-base/paid-services-of-indiamart">IndiaMART plans</a>; <a href="https://www.wedmegood.com/vendors/jaipur/wedding-favors/">WedMeGood Jaipur favours</a>; <a href="https://www.weddingwire.in/wedding-gifts/jaipur">WeddingWire Jaipur gifts</a>; <a href="https://about.mappls.com/app/features/add-place/">Mappls</a>; <a href="https://support.apple.com/en-in/guide/business/axmef1c47twq/web">Apple Business</a>; <a href="https://www.bing.com/forbusiness/">Bing Places</a>; <a href="https://www.justdial.com/Free-Listing">Justdial</a>; <a href="https://allevents.in/pages/pricing">AllEvents</a>; <a href="https://www.district.in/events/list-your-event">District</a></td></tr>
+      <tr><td>Programs and schemes</td><td><a href="https://www.udyamregistration.gov.in/">Udyam</a>; <a href="https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html">Startup India recognition</a>; <a href="https://istart.rajasthan.gov.in/startup-apply">iStart Rajasthan</a>; <a href="https://sell.amazon.in/grow-your-business/amazon-saheli">Amazon Saheli</a>; <a href="https://ficciflo.com/flo-jaipur/">FICCI FLO Jaipur</a>; <a href="https://ssoapps.rajasthan.gov.in/imsupy/Introduction.aspx">Nari Shakti Udyam Protsahan Yojana</a>; <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/oct/doc20241029426401.pdf">PM Mudra (PIB)</a>; <a href="https://shop.shethepeople.tv/products/digital-women-awards-2026-apply-now">SheThePeople Digital Women Awards 2026</a></td></tr>
+      <tr><td>Search results scan</td><td>Run on 11 Oct 2026 on a US-based search index (not google.co.in); positions are directional</td></tr>
+    </tbody>
+  </table></div>
+  <hr>
+  <p class="small">Prepared 11 October 2026 for Vanshika Bhatia and Amar. Repo copy: <code>docs/growth-plan/</code> (this PDF and its HTML source) alongside <code>docs/19-organic-growth-playbook.md</code>. Re-baseline the targets after four weeks of data; review the whole plan every quarter.</p>
+</section>
+
+
+</div>
+</body>
+</html>
